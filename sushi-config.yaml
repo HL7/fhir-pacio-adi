@@ -70,7 +70,7 @@ menu:
     Portable Medical Order (PMO): pmo_guidance.html
   Artifacts:
     Profiles by Resource Type: artifact_resource_type.html
-    Artifacts Summary: artifacts.html
+    Artifacts Summary Table: artifacts.html#artifacts-table
 #    Capability Statement: artifacts.html#behavior-capability-statements
 #    Structures - Resource Profiles: artifacts.html#structures-resource-profiles
 #    Structures - Extensions: artifacts.html#structures-extension-definitions
