@@ -82,9 +82,7 @@ Description: "This abstract profile defines constraints that represent common ad
 * section[advance_directive_source_form].code = ADITempCS#advance_directive_source_form
 * section[advance_directive_source_form].entry only Reference(ADISourceFormInformation)
 
-* section.extension contains    
-    adi-clause-extension named ClauseExtension 0..* and
-    adi-expiration-date-extension named ExpirationDateExtension 0..1
+* section.extension contains adi-expiration-date-extension named ExpirationDateExtension 0..1
         
 // need to add notes on which attester roles there are. Change name of personal_attester to witness_attester professional_attester to notary_attester
 // Need to add an extension with a code that explains the role, witness or notary. Others?

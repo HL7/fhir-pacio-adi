@@ -50,7 +50,8 @@ Description: "This Composition profile is used to represent a Provider-Authored 
 
 // ******* Medical Orders Section ********
 * section[portable_medical_orders] ^short = "Portable Medical Orders"
-* section[portable_medical_orders].extension[adi-clause-extension] ^short = "Section clause, additional instructions, or information"
+* section[portable_medical_orders].extension contains adi-clause-extension named ClauseExtension 0..*
+* section[portable_medical_orders].extension[ClauseExtension] ^short = "Section clause, additional instructions, or information"
 * section[portable_medical_orders].title 1..1 MS
 * section[portable_medical_orders].code 1..1 MS
 * section[portable_medical_orders].code = $LOINC#93037-0 "Portable medical order form" // MLT: Invariant contstraint of section.code = Composition.type (JIRA)
@@ -81,7 +82,8 @@ Description: "This Composition profile is used to represent a Provider-Authored 
 // ******* PMO Completion Information Section ********
 
 * section[completion_information] ^short = "Portable medical order completion information"
-* section[completion_information].extension[adi-clause-extension] ^short = "Administrative, instructional, and/or legal information"
+* section[completion_information].extension contains adi-clause-extension named ClauseExtension 0..*
+* section[completion_information].extension[ClauseExtension] ^short = "Administrative, instructional, and/or legal information"
 * section[completion_information].title 1..1 MS
 * section[completion_information].code 1..1 MS
 * section[completion_information].code = $LOINC#106522-6 // "Portable medical order completion information" // Code is LOINC pre-release as on 11/03/2022 - https://loinc.org/prerelease/
