@@ -71,13 +71,13 @@ menu:
   Artifacts:
     Profiles by Resource Type: artifact_resource_type.html
     Artifacts Summary: artifacts.html
-    Capability Statement: artifacts.html#behavior-capability-statements
-    Structures - Resource Profiles: artifacts.html#structures-resource-profiles
-    Structures - Extensions: artifacts.html#structures-extension-definitions
-    Terminology - Value Sets: artifacts.html#terminology-value-sets
-    Terminology - Local Code Systems: artifacts.html#terminology-code-systems
-    Example Instances: artifacts.html#example-example-instances
-    Behavior - Search Parameters: search_parameters.html
+#    Capability Statement: artifacts.html#behavior-capability-statements
+#    Structures - Resource Profiles: artifacts.html#structures-resource-profiles
+#    Structures - Extensions: artifacts.html#structures-extension-definitions
+#    Terminology - Value Sets: artifacts.html#terminology-value-sets
+#    Terminology - Local Code Systems: artifacts.html#terminology-code-systems
+#    Example Instances: artifacts.html#example-example-instances
+#    Behavior - Search Parameters: search_parameters.html
   Examples: examples_summary.html
   Change Log: change_log.html
   Downloads: downloads.html
