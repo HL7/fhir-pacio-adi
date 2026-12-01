@@ -91,6 +91,7 @@ Alias: $VSACHospiceOrPalliativeCareEnrollmentIndicator = https://cts.nlm.nih.gov
 
 // Standard extension aliases
 Alias: $data-absent-reason = http://terminology.hl7.org/CodeSystem/data-absent-reason
+Alias: $HL7ListEmptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason
 Alias: $additional-binding = http://hl7.org/fhir/tools/StructureDefinition/additional-binding
 
 Alias: $VSACADIAdvanceDirectiveCategoriesGrouper = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.25
