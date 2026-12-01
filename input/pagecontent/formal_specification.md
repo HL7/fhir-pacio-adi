@@ -134,21 +134,13 @@ An example of this representation is shown in the resource snippet below:
 
 #### Advance Directive CDA Document Structure Requirements
 
-CDA attachments **SHALL** align with the [HL7 CDA® R2 Implementation Guide: Personal Advance Care Plan (Personal ACP) Document, Release 1 STU3 - US Realm](https://www.hl7.org/implement/standards/product_brief.cfm?product_id=434) specification:
-
-* Set the FHIR `DocumentReference.content.attachment.format.system` element to "http://terminology.hl7.org/CodeSystem/v3-HL7DocumentFormatCodes" 
-* Set the FHIR `DocumentReference.content.attachment.format.code` element to one of two options depending on the CDA format:
-
-| Format              | DocumentReference.content.format.code               |
-| ------------------- | --------------------------------------------------- |
-| Structured Body     | urn:hl7-org:sdwg:Personal ACP-structuredBody:1.3.1          |
-{: .grid }
-
-Note: All CDA Document Representations utilize a structured body.  The non-xmlBody option is never used.  All CDA ADI Documents use the "minimally structured" approach to packaging document content. 
+CDA Advance Healthcare Directive Documents **SHOULD** use the "minimally structured document" approach to packaging document content which utilizes the StructuredBody option for the CDA document's format. However, CDA document representations **MAY** use the NonXMLBody although it is not recommended. 
 
 The first section of a minimally structured document always contains the full human rendering of the complete "source form" of the document. The initial section ensures the structured documents meets the minimal requirement to make all of the contained information accessible for human readability. Subsequent structured sections containing machine processable information and the linked human narrative of the data are included following the Source Form Section. The LOINC Code for the Source Form Section is always identical to the LOINC code used for the specific document type (ClinicalDocument.code).
 
-The "minimally structured document" approach enables document creators to immediately begin exchanging documents and their required entries without sacrificing the information conveyed by the document.  It enables the wholeness principle to be met while incrementally allowing the amount of machine processable data to increase gradually over time.
+The "minimally structured document" approach enables document creators to immediately begin exchanging documents and their required entries without sacrificing the information conveyed by the document. It enables the wholeness principle to be met while incrementally allowing the amount of machine processable data to increase gradually over time.
+
+The FHIR DocumentReference.content.attachment.format.code element is used to determine which CDA document format is available. Format codes are established in the "http://terminology.hl7.org/CodeSystem/v3-HL7DocumentFormatCodes" CodeSystem.
 
 An example of this representation is shown in the resource snippet below:
 
