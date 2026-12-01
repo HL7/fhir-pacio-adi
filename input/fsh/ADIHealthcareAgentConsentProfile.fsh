@@ -11,7 +11,7 @@ The authorized personal representative appointed as healthcare agents are refere
 * obeys HCA-consent-category
 * obeys HCA-provision-purpose
 
-* text 1..1 MS
+* text 0..1 MS
 
 * status MS
 * status = #active
@@ -56,6 +56,7 @@ The authorized personal representative appointed as healthcare agents are refere
 * provision.actor.reference only Reference(ADIHealthcareAgentParticipant)
 * provision.actor.reference ^comment = "authorized personal representative"
 
+* provision.action 0..* MS
 * provision.action from ADIHCADecisionsVS (extensible)
 * provision.action ^comment = "Actions without a defined code are placed in action.text."
 * provision.purpose from http://terminology.hl7.org/ValueSet/v3-ActReason (required)

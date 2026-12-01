@@ -16,6 +16,7 @@
 <artifact id="StructureDefinition/ADI-Composition-Header" key="StructureDefinition-ADI-Composition-Header" name="ADI Composition Header"/>
 <artifact id="ValueSet/ADICompositionStatusVS" key="ValueSet-ADICompositionStatusVS" name="ADI Composition Status"/>
 <artifact deprecated="true" id="ValueSet/PADIConsentActorRoleVS" key="ValueSet-PADIConsentActorRoleVS" name="ADI Consent Actor Role"/>
+<artifact id="Composition/ConsentExample1A-NoHealthcareAgentAssigned" key="Composition-ConsentExample1A-NoHealthcareAgentAssigned" name="ADI Consent Example 1 - LW form with no Healthcare Agent Section in the ADI Composition."/>
 <artifact id="StructureDefinition/ADI-DecisionalCapacity" key="StructureDefinition-ADI-DecisionalCapacity" name="ADI Decisional Capacity"/>
 <artifact id="StructureDefinition/ADI-DocumentReference" key="StructureDefinition-ADI-DocumentReference" name="ADI Document Reference"/>
 <artifact id="ValueSet/ADIDocumentReferenceStatusVS" key="ValueSet-ADIDocumentReferenceStatusVS" name="ADI Document Reference Status"/>
@@ -85,6 +86,7 @@
 <artifact id="StructureDefinition/adi-clause-extension" key="StructureDefinition-padi-clause-extension" name="Clause"/>
 <artifact deprecated="true" id="ValueSet/ADIConsentTypeVS" key="ValueSet-PADIConsentTypeVS" name="Consent Type"/>
 <artifact id="SearchParameter/Consent-id" key="SearchParameter-Consent-id" name="Consent-id"/>
+<artifact id="Consent/ConsentExample2-Smith-Johnson-BasePermits" key="Consent-ConsentExample2-Smith-Johnson-BasePermits" name="ConsentExample2-Smith-Johnson-BasePermits"/>
 <artifact deprecated="true" id="StructureDefinition/padi-contextualValue-extension" key="StructureDefinition-padi-contextualValue-extension" name="Contextual Value"/>
 <artifact id="StructureDefinition/adi-dataEnterer-extension" key="StructureDefinition-padi-dataEnterer-extension" name="Data Enterer"/>
 <artifact deprecated="true" id="StructureDefinition/adi-document-location" key="StructureDefinition-adi-document-location" name="Document Location"/>

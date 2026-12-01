@@ -475,8 +475,6 @@ Usage: #example
 * telecom[0].use = #work
 
 
-
-// TODO update text
 Instance: Example-Smith-Johnson-HealthcareAgentConsent
 InstanceOf: ADIHealthcareAgentConsentPermit
 Description: "Example Patient Smith-Johnson Healthcare Agent Consent"
@@ -495,8 +493,8 @@ Usage: #example
 
 * provision.actor[+].role = $LOINC#75783-1 "Primary healthcare agent [Reported]"
 * provision.actor[=].reference = Reference(Example-Smith-Johnson-HealthcareAgent1)
-* provision.actor[+].role = $LOINC#75784-9 "First alternate healthcare agent [Reported]"
-* provision.actor[=].reference = Reference(Example-Smith-Johnson-HealthcareAgent2)
+// * provision.actor[+].role = $LOINC#75784-9 "First alternate healthcare agent [Reported]"
+// * provision.actor[=].reference = Reference(Example-Smith-Johnson-HealthcareAgent2)
 
 * provision.action[+] = ADIHCADecisionsCS#intubation "Intubation"
 * provision.action[+] = ADIHCADecisionsCS#tube-feeding "Tube feeding"
