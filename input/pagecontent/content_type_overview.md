@@ -88,7 +88,13 @@ Advance healthcare decision documents may take several forms, including scanned 
 
 This implementation guide is designed to guide a range of digitization levels, ranging from scanned documents to fully discrete FHIR documents. Some types of advance healthcare directive documents can be more digitized than others. For example, PMOs need to have more structured data than person-authored advance healthcare directives which contain more free-text care preferences.This is described in more detail in the [ADI FHIR Document Structure](content_type_overview.html#adi-fhir-document-structure) section.
 
-The diagram below further illustrates how these documents are organized. The FHIR `DocumentReference` resource is used for "indexing" of documents, similar to the way a library uses a card catalog to index books based on different search criteria, for example, by title, author, date, or classification code.  The DocumentReference can be used in the same way for searching and finding documents with specific attributes such as type of document, subject (e.g., patient), author, dates.  These attributes are provided in the metadata of the DocumentReference so that the actual documents do not have to be accessed for most common searches.  A complete list of search capabilities on DocumentReference can be found in the [Search Parameters](search_parameters.html#adi-documentreference-documentreference) section.
+The diagram below shows how DocumentReference resource structures are used to organize information related to a single logical document. 
+
+The FHIR DocumentReference resource is used to "index" a single logical document, similar to the way a library uses a card catalog to index books based on different search criteria, for example, by title, author, date, or classification code. The DocumentReference can be used in the same way for searching and finding documents with specific attributes such as type of document, subject (e.g., patient), author, dates. These attributes are provided in the metadata of the DocumentReference so that the actual documents do not have to be accessed for most common searches. A complete list of search capabilities on DocumentReference can be found in the [Search Parameters](search_parameters.html#adi-documentreference-documentreference) section.
+
+Each DocumentReference may offer the indexed document in different available formats. For example, the document may be available in a pdf format, CDA format or FHIR Document format, enabling the document recipient to retrieve its preferred format for information processing. 
+
+Additionally, DocumentReference resources are used to locate prior "replaced" versions of a document or to access the digital signature page associated with the document. 
 
 <p align="center">
     <object data="ADI_profile_resource_relationships3.svg" type="image/svg+xml" width="70%"></object>
