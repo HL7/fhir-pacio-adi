@@ -54,8 +54,8 @@ Description: "This Composition profile is used to represent a Person-Authored ad
 * section[healthcare_agent].code 1..1 
 * section[healthcare_agent].code = $LOINC#81335-2
 * section[healthcare_agent].entry 
-* section[healthcare_agent].entry only Reference(ADIHealthcareAgentConsent or ADIHealthcareAgentParticipant)
-* section[healthcare_agent].emptyReason from ADINoHealthcareAgentIncludedReasonVS (required)
+* section[healthcare_agent].entry only Reference(ADIHealthcareAgentConsentPermit)
+* section[healthcare_agent].emptyReason from $ADINoHealthcareAgentIncludedReason (required)
 * section[healthcare_agent].emptyReason ^short = "This is only MS (must support) if the document types are supported."
 * section[healthcare_agent] obeys HCA-section-entries
 // TODO add guidance around this emptyReason element

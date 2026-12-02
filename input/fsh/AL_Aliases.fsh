@@ -93,6 +93,7 @@ Alias: $VSACHospiceOrPalliativeCareEnrollmentIndicator = https://cts.nlm.nih.gov
 Alias: $data-absent-reason = http://terminology.hl7.org/CodeSystem/data-absent-reason
 Alias: $HL7ListEmptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason
 Alias: $additional-binding = http://hl7.org/fhir/tools/StructureDefinition/additional-binding
+Alias: $ADINoHealthcareAgentIncludedReason = https://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1240.2
 
 Alias: $VSACADIAdvanceDirectiveCategoriesGrouper = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.25
 Alias: $VSACADIDecisionalCapacity = https://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.49 // http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1240.1 // MLT20250610: replace with the VSAC subset once provided.

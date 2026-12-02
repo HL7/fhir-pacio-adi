@@ -70,13 +70,13 @@ Description: "This profile is used to represent permit consents for an advance d
 
 * provision.type = #permit
 
-Profile: ADIHealthcareAgentConsentDeny
-Parent: ADIHealthcareAgentConsent
-Id: ADI-HealthcareAgentConsentDeny
-Title: "ADI Healthcare Agent Consent Deny"
-Description: "The ADI Healthcare Agent Consent Deny profile is used to constrain the powers permitted for the healthcare agent appointment through the ADI Healthcare Agent Consent Permit profile."
+// Profile: ADIHealthcareAgentConsentDeny
+// Parent: ADIHealthcareAgentConsent
+// Id: ADI-HealthcareAgentConsentDeny
+// Title: "ADI Healthcare Agent Consent Deny"
+// Description: "The ADI Healthcare Agent Consent Deny profile is used to constrain the powers permitted for the healthcare agent appointment through the ADI Healthcare Agent Consent Permit profile."
 
-* provision.type = #deny
+// * provision.type = #deny
 
 
 // [TODO] need to add guidance that first provision is the base set of rules, and the nested ones are exceptions to the rules.

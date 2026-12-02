@@ -51,8 +51,6 @@ Description: "Betsy Smith-Johnson MHAD Composition Example"
 * custodian = Reference(Organization/Example-Smith-Johnson-OrganizationCustodian1)
 // * event.detail = Reference(Binary/MHAD-Example-Smith-Johnson-Binary)
 
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-Notary2)
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgent1)
 * section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgentConsent2)
 
 * section[healthcare_agent].title = "Appointment of a Primary Healthcare Agent and Alternate Healthcare Agents"

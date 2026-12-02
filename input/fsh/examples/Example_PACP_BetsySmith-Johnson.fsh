@@ -221,11 +221,7 @@ Usage: #example
 
 </div>"
 
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-Notary1)
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgent1)
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgent2)
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgentConsent)
-// will need to add HCA authority when the profile is created
+* section[healthcare_agent].entry[+] = Reference(ConsentExample4-Smith-Johnson-PermitAndDeny)
 
 
 * section[gpp_personal_care_experience].title = "Patient Goals, Preferences, and Priorities for Care Experience"
