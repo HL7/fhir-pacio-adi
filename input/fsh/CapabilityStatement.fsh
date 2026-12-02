@@ -176,7 +176,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].code = #history-instance
 * rest.resource[=].referencePolicy = #resolves
 * rest.resource[=].supportedProfile[0] = Canonical(ADI-HealthcareAgentConsentPermit)
-* rest.resource[=].supportedProfile[+] = Canonical(ADI-HealthcareAgentConsentDeny)
+// * rest.resource[=].supportedProfile[+] = Canonical(ADI-HealthcareAgentConsentDeny)
 * rest.resource[=].type = #Consent
 
 // **** DocumentReference Expectations ****

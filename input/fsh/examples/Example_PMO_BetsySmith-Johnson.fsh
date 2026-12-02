@@ -31,8 +31,8 @@ Usage: #example
 * entry[=].resource = Example-Smith-Johnson-Endpoint2
 * entry[+].fullUrl = "http://www.example.org/fhir/Consent/Example-Smith-Johnson-HealthcareAgentConsent-Permit"
 * entry[=].resource = Example-Smith-Johnson-HealthcareAgentConsent-Permit
-* entry[+].fullUrl = "http://www.example.org/fhir/Consent/Example-Smith-Johnson-HealthcareAgentConsent-Deny"
-* entry[=].resource = Example-Smith-Johnson-HealthcareAgentConsent-Deny
+// * entry[+].fullUrl = "http://www.example.org/fhir/Consent/Example-Smith-Johnson-HealthcareAgentConsent-Deny"
+// * entry[=].resource = Example-Smith-Johnson-HealthcareAgentConsent-Deny
 * entry[+].fullUrl = "http://www.example.org/fhir/RelatedPerson/Example-Smith-Johnson-HealthcareAgent1"
 * entry[=].resource = Example-Smith-Johnson-HealthcareAgent1
 * entry[+].fullUrl = "http://www.example.org/fhir/Provenance/Example-Smith-Johnson-PMOProvenance1"
@@ -79,7 +79,7 @@ Usage: #example
 
 * event.detail[0] = Reference(PractitionerRole/ADI-Facilitator-MSW-MargaretReynolds)
 * event.detail[+] = Reference(Consent/Example-Smith-Johnson-HealthcareAgentConsent-Permit)
-* event.detail[+] = Reference(Consent/Example-Smith-Johnson-HealthcareAgentConsent-Deny)
+// * event.detail[+] = Reference(Consent/Example-Smith-Johnson-HealthcareAgentConsent-Deny)
 
 * section[advance_directive_source_form].title = "Example Source Form - Betsy Smith-Johnson"
 * section[advance_directive_source_form].code = ADITempCS#advance_directive_source_form
@@ -223,20 +223,20 @@ Usage: #example
 * provision.actor.role = $LOINC#75783-1 "Primary healthcare agent [Reported]"
 * provision.actor.reference = Reference(RelatedPerson/Example-Smith-Johnson-HealthcareAgent1)
 
-Instance: Example-Smith-Johnson-HealthcareAgentConsent-Deny
-InstanceOf: ADIHealthcareAgentConsentDeny
-Description: "Example of ADI Healthcare Agent Deny"
-Usage: #example
+// Instance: Example-Smith-Johnson-HealthcareAgentConsent-Deny
+// InstanceOf: ADIHealthcareAgentConsentDeny
+// Description: "Example of ADI Healthcare Agent Deny"
+// Usage: #example
 
-* text.status = #additional
-* text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
-<p>I am consenting for my son Charles to be my primary healthcare agent and I am denying him to make decisions on my behalf about nutrition.</p>
-</div>"
-* status = #active
-* patient = Reference(Example-Smith-Johnson-Patient1)
-* policy.uri = "http://example.org/healthcare-agent-policy"  // fictitious policy URL for example
-* provision.actor.role = $LOINC#75783-1 "Primary healthcare agent [Reported]"
-* provision.actor.reference = Reference(RelatedPerson/Example-Smith-Johnson-HealthcareAgent1)
+// * text.status = #additional
+// * text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
+// <p>I am consenting for my son Charles to be my primary healthcare agent and I am denying him to make decisions on my behalf about nutrition.</p>
+// </div>"
+// * status = #active
+// * patient = Reference(Example-Smith-Johnson-Patient1)
+// * policy.uri = "http://example.org/healthcare-agent-policy"  // fictitious policy URL for example
+// * provision.actor.role = $LOINC#75783-1 "Primary healthcare agent [Reported]"
+// // * provision.actor.reference = Reference(RelatedPerson/Example-Smith-Johnson-HealthcareAgent
 
 Instance: ADI-Facilitator-MSW-MargaretReynolds
 InstanceOf: ADIFacilitator
