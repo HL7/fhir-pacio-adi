@@ -19,9 +19,17 @@ Subsequent versions of this guide will address another type of Person-Authored A
 
 ### Background
 
-Advance healthcare directive interoperability is a complex area that involves many stakeholders.  The HL7 workgroup sponsor for this FHIR IG is Patient Empowerment.  HL7 co-sponsor workgroups include Patient Care, Orders & Observations, and Community Based Care and Privacy.  As part of the Post-Acute Care Interoperability's (PACIO) main goal in improving care transitions, the PACIO Community has adopted this project as a critical use case.  The PACIO Community and sponsoring workgroups have a strong interest in the topic of advance healthcare directive interoperability with FHIR, and will support the community engagement and technical FHIR IG development needed for advance healthcare directive interoperability.  PACIO is supported by MITRE, the Centers for Medicare & Medicaid Services (CMS), Assistant Secretary for Technology Policy (ASTP), and many other clinical, technical, and industry association stakeholders.
+Advance healthcare directive interoperability is a complex area involving many stakeholders. This implementation guide (IG) is sponsored by the HL7 Patient Empowerment Work Group and co-sponsored by Patient Care, Orders & Observations, and Community Based Care and Privacy. The Post-Acute Care Interoperability (PACIO) Community has adopted this project as a critical use case supporting person-centered care and improved care transitions. PACIO is supported by MITRE, the Centers for Medicare & Medicaid Services (CMS), the Assistant Secretary for Technology Policy (ASTP), and numerous clinical, technical, and industry stakeholders.
 
-FHIR profiles have been developed for several existing FHIR resources to represent Person-Authored advance healthcare directives for concepts such as living will, durable medical power of attorney, personal health goals, care experience preferences, treatment intervention preferences, and upon death preferences.  For more details on advance healthcare directive interoperability and the content types within scope of this IG, refer to the General Guidance section of this IG.
+This IG defines two document profiles consistent with the FHIR Clinical Documents profile:
+
+- Person-Authored Advance Healthcare Directives: Support health agent appointments, personal health goals, care experience preferences, treatment intervention preferences (living wills), upon-death preferences, and mental health advance directives.
+
+- Provider-Authored Advance Healthcare Directives: Support portable medical orders.
+
+These profiles build upon earlier work supporting advance healthcare directive exchange using CDA. The FHIR and CDA document representations have been developed in alignment, with both formats supporting the document creation and update use cases addressed in this IG.
+
+For additional information about advance healthcare directive interoperability and the content types within scope, refer to the General Guidance section of this IG.
 
 ### Project Need
 
