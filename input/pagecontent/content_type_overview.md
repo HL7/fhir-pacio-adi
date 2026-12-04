@@ -126,15 +126,17 @@ Reference the IG section, [Advance Directive Structure Requirements](formal_spec
 ##### Minimally Structured Documents: A Better Implementation Approach
 Minimally Structured Documents enable an optimizable Progressive Structuring design which supports Progressive Interoperability. Healthcare interoperability has long presented implementers with an uncomfortable choice. Unstructured documents faithfully preserve the complete human-readable clinical story but expose little information for machine processing. Fully structured documents maximize computable content but require substantial implementation effort and the resulting rendered information feels unfamiliar for human users. Minimally Structured Documents provide a practical middle ground by preserving the native source form within a structured document framework and requiring the minimal structured data needed to support downstream workflows and clinical decisions by meeting implementers where they are today. Rather than treating interoperability as an all or nothing proposition to be achieved in a single leap, the Minimally Structured Documents approach offers optimal evolution through Progressive Interoperability. This incremental approach reduces implementation risk while steadily increasing interoperability, computable value, and practical utility over time. It is an intermediate goal as implementers increase the amount of structured data as it adds value.
 
-#### Handling Expiration Dates
-ADI documents should have a time period whereby the patient preferences or the PMOs are legally valid. These are indicated by expiration dates within the `Person-Authored Composition` and `PMO Composition` profiles as such:
-* the start date for the AD:        `Composition.date`
-* the expiration date for the AD:   `Composition:extension:ExpirationDateExtension`
+#### Handling Document Completion and Expiration Dates
+Handling Document Completion and Expiration Dates
+ADI documents have a time period whereby the patient preferences or the PMOs are legally valid. 
 
-These expiration dates apply to the document as a whole. They do not represent the notion of "trial period" for intervention acts covered in a PMO.
+The start of the valid period begins when all required signatures are completed. That point in time is considered the "effective date" of the document is represented in the Composition.date element. 
 
-Documents that have an expiration date carry specialzed registration information which describes the Expiration Date associated with the document. 
-* the expiration date of the AD document is indicated in DocumentReference.context.period.end.
+If the document includes an expiration date it is represented in the Composition:extension:ExpirationDateExtension element. Expiration dates apply to the document as a whole. They do not represent the notion of "trial period" for intervention acts covered in a PMO.
+
+The valid period for a document is included as metadata about the document in DocumentReference.context.period.start and context.period.end.
+
+DocumentReference.date represents the instant when the DocumentReference is created. The Composition.date is carried in the DocumentReference in the content.attachment.creation dateTime element. 
 
 
 
