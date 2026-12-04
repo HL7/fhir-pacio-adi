@@ -196,7 +196,11 @@ The FHIR Practitioner Resource is used to represent the individual care provider
 The FHIR Organization Resource is used to represent the provider organization that is providing care to the person, or patient. The employer of the practitioner or facilitating care team member may also be expressed using the Organization Resource, if a portable medical order is the document being created, updated, or completed.
 
 #### Provenance Is Used to Record Relevant Activities Performed on the Document
-The FHIR Provenance Resource is used to record relevant actions taken on or for an advance healthcare directive document throughout the life-cycle of of the document.  This resource documents important elements such as authorship and verification of the directive, providing easily accessible transparent auditability for trust and integrity when measurement and clinical reliance are needed.  
+The FHIR Provenance Resource is used to record relevant actions taken on or for an advance healthcare directive document throughout the life-cycle of of the document. Access to Provenance Resources provides accessible transparent auditability for trust and integrity when measurement and clinical reliance are needed.
+
+The Provenance resource documents important elements such as authorship (Created/Updated action and associated author) and any of the revocation actions such as void, deprecate, or marked as entered-in-error. The current Provenance Profile doesn't constrain the coded vocabulary required for recording Provenance activities.
+
+For future consideration:  the use of Provenenance Resources to record signature information is under consider for a future version of this implmentation guide.
 
 #### Composition Is Used to Organize the Attested Source Form and Human Readable Content along with Associated Machine Processable Entries
 The FHIR Composition Resource is is used to hold and expose the attested content of the source form, and enable inclusion of computable data essential to usability and exchange between systems.
