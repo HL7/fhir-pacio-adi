@@ -110,7 +110,7 @@ There is movement within the FHIR community to begin using the Provenance resour
     </p>
 </blockquote>
 
-#### Utilizing Minimally Structured Documents
+#### Utilizing Minimally Structured Documents That Start with a Source Form of the Document
 
 The ADI document types follow an approach which initially supports the minimal amount of required structured data. Under this approach, the native Source Form of the document is always included in the initial section of the Composition. The Source Form section is the section in the Composition resource where `section.code` equals `Composition.type`. The Source Form Section includes the Binary representation (The Source Form entry) of the source document information as it was operated on by individuals involved in the completion of the document. The Source Form Entry also may include additional machine processable data about the jurisdiction associated with the Source Form, its copyright holder, or other identifying information use as a Source Form designation established by the local jurisdiction, such as "Louisiana LaPOST".
 
