@@ -31,7 +31,7 @@ license: CC0-1.0
 fhirVersion: 4.0.1
 dependencies:
   hl7.fhir.us.core: 9.0.0
-  hl7.fhir.uv.fhir-clinical-document: 1.0.1
+  hl7.fhir.uv.fhir-clinical-document: 1.1.0
 parameters:
   shownav: 'true'
   show-inherited-invariants: true
@@ -70,14 +70,14 @@ menu:
     Portable Medical Order (PMO): pmo_guidance.html
   Artifacts:
     Profiles by Resource Type: artifact_resource_type.html
-    Artifacts Summary: artifacts.html
-    Capability Statement: artifacts.html#behavior-capability-statements
-    Structures - Resource Profiles: artifacts.html#structures-resource-profiles
-    Structures - Extensions: artifacts.html#structures-extension-definitions
-    Terminology - Value Sets: artifacts.html#terminology-value-sets
-    Terminology - Local Code Systems: artifacts.html#terminology-code-systems
-    Example Instances: artifacts.html#example-example-instances
-    Behavior - Search Parameters: search_parameters.html
+    Artifacts Summary Table: artifacts.html#artifacts-table
+#    Capability Statement: artifacts.html#behavior-capability-statements
+#    Structures - Resource Profiles: artifacts.html#structures-resource-profiles
+#    Structures - Extensions: artifacts.html#structures-extension-definitions
+#    Terminology - Value Sets: artifacts.html#terminology-value-sets
+#    Terminology - Local Code Systems: artifacts.html#terminology-code-systems
+#    Example Instances: artifacts.html#example-example-instances
+#    Behavior - Search Parameters: search_parameters.html
   Examples: examples_summary.html
   Change Log: change_log.html
   Downloads: downloads.html
@@ -87,12 +87,24 @@ pages:
     title: Home
   content_type_overview.md:
     title: Content Type Overview
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   document_lifecycle.md:
     title: Document Lifecycle
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   system_use_cases.md:
     title: System Use Cases
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   formal_specification.md:
     title: Formal Specification
+    extension:
+      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+        valueCode: trial-use
   security_privacy_consent.md:
     title: Security, Privacy, and Consent
   signatures.md:
@@ -101,22 +113,46 @@ pages:
     title: Recommended Search Parameters
   key_terms_and_acronyms.md:
     title: Appendix A - Key Terms and Acronyms
+    extension:
+      - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+        valueCode: informative
   appendix_b_msd_progressive_structuring.md:
     title: Appendix B - Progressive Structuring
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   pacp_workflow.md:
     title: Person-Authored Document Workflow
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   pacp_guidance.md:
     title: Person-Authored Advance Care Plan (PACP) Guidance
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   mhad_guidance.md:
     title: Mental Health Advance Directive (MHAD) Guidance
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   pmo_workflow.md:
     title: Provider-Authored Document Workflow
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   pmo_guidance.md:
     title: Portable Medical Order (PMO) Guidance
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   package_dependencies.md:
     title: Package Dependencies
   artifact_resource_type.md:
     title: Profiles by Resource Type
+    extension:
+    - url: http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status
+      valueCode: informative
   examples_summary.md:
     title: Examples Summary
   change_log.md:

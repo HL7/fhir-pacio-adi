@@ -134,7 +134,7 @@ Extension: ClauseExtension
 Id: adi-clause-extension
 Title: "Clause"
 Description: "A clause or set of clauses relevant to the resource or element being extended"
-Context: Composition, Consent
+Context: Composition, Composition.section, Consent
 * extension 1..*
 * extension contains
 	Title 0..1 and

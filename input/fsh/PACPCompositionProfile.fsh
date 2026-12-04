@@ -5,9 +5,17 @@ Title: "ADI Person-Authored Composition"
 Description: "This Composition profile is used to represent a Person-Authored advance healthcare directive document. A Person-Authored advance healthcare directive document is categorized as a personal advance care plan (Personal ACP) document. This subset of advance healthcare directive documents expresses the person’s own preferences and consent to appoint a healthcare agent(s) and permit or deny the healthcare agent’s powers to make decisions when the person can’t communicate."
 
 * author only Reference($USCorePatient)
-* attester 1..* MS      // made required (FHIR-46446)
-* attester.party only Reference($USCorePatient or RelatedPerson or ADIWitness or ADINotary or ADIPractitionerRole)
-* attester.mode = #personal
+* attester 1..* MS
+// * attester.party only Reference($USCorePatient or RelatedPerson or ADIWitness or ADINotary or ADIPractitionerRole) // mlt_20261129: moved party to each sliced role.
+
+* attester contains
+    personal_attester 1..* and
+    official_attester 0..*
+
+* attester[personal_attester].mode = #personal
+* attester[personal_attester].party only Reference($USCorePatient or $USCoreRelatedPerson)
+* attester[official_attester].mode = #official
+* attester[official_attester].party only Reference(ADIWitness or ADINotary)
 
 // fix for FHIR-55633 tying .category and .type to VSAC value sets.
 * category from $VSACADIAdvanceDirectiveCategories (extensible)
@@ -46,8 +54,8 @@ Description: "This Composition profile is used to represent a Person-Authored ad
 * section[healthcare_agent].code 1..1 
 * section[healthcare_agent].code = $LOINC#81335-2
 * section[healthcare_agent].entry 
-* section[healthcare_agent].entry only Reference(ADIHealthcareAgentConsent or ADIHealthcareAgentParticipant)
-* section[healthcare_agent].emptyReason from ADINoHealthcareAgentIncludedReasonVS (required)
+* section[healthcare_agent].entry only Reference(ADIHealthcareAgentConsentPermit)
+* section[healthcare_agent].emptyReason from $ADINoHealthcareAgentIncludedReason (required)
 * section[healthcare_agent].emptyReason ^short = "This is only MS (must support) if the document types are supported."
 * section[healthcare_agent] obeys HCA-section-entries
 // TODO add guidance around this emptyReason element

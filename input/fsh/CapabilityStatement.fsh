@@ -13,7 +13,7 @@ Usage: #definition
 * fhirVersion = #4.0.1
 * format[0] = #xml
 * format[+] = #json
-* implementationGuide = "http://hl7.org/fhir/us/pacio-adi/ImplementationGuide/hl7.fhir.pacio-adi"
+* implementationGuide = "http://hl7.org/fhir/us/pacio-adi/ImplementationGuide/hl7.fhir.us.pacio-adi"
 * jurisdiction = urn:iso:std:iso:3166#US
 * kind = #requirements
 * name = "PacioAdiCapabilityStatement"
@@ -93,8 +93,8 @@ Usage: #definition
 * rest.resource[=].interaction[=].extension.valueCode = #SHOULD
 * rest.resource[=].interaction[=].code = #history-instance
 * rest.resource[=].referencePolicy = #resolves
-* rest.resource[=].supportedProfile[0] = Canonical(ADI-Composition-Header)
-* rest.resource[=].supportedProfile[+] = Canonical(ADI-PACPComposition)
+// * rest.resource[=].supportedProfile[0] = Canonical(ADI-Composition-Header)
+* rest.resource[=].supportedProfile[0] = Canonical(ADI-PACPComposition)
 * rest.resource[=].supportedProfile[+] = Canonical(ADI-PMOComposition)
 * rest.resource[=].type = #Composition
 
@@ -176,7 +176,7 @@ Usage: #definition
 * rest.resource[=].interaction[=].code = #history-instance
 * rest.resource[=].referencePolicy = #resolves
 * rest.resource[=].supportedProfile[0] = Canonical(ADI-HealthcareAgentConsentPermit)
-* rest.resource[=].supportedProfile[+] = Canonical(ADI-HealthcareAgentConsentDeny)
+// * rest.resource[=].supportedProfile[+] = Canonical(ADI-HealthcareAgentConsentDeny)
 * rest.resource[=].type = #Consent
 
 // **** DocumentReference Expectations ****

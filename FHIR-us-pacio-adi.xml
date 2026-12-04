@@ -26,7 +26,7 @@
 <artifact deprecated="true" id="StructureDefinition/PADI-Goal" key="StructureDefinition-PADI-Goal" name="ADI Goal"/>
 <artifact id="CodeSystem/ADIPreferenceCategoryCS" key="CodeSystem-PADIGoalCategoryCS" name="ADI Goal Category Code System"/>
 <artifact id="StructureDefinition/ADI-HealthcareAgentConsent" key="StructureDefinition-ADI-HealthcareAgentConsent" name="ADI Healthcare Agent Consent"/>
-<artifact id="StructureDefinition/ADI-HealthcareAgentConsentDeny" key="StructureDefinition-ADI-ADIConsentDeny" name="ADI Healthcare Agent Consent Deny"/>
+<artifact deprecated="true" id="StructureDefinition/ADI-ADIConsentDeny" key="StructureDefinition-ADI-ADIConsentDeny" name="ADI Healthcare Agent Consent Deny"/>
 <artifact id="StructureDefinition/ADI-HealthcareAgentConsentPermit" key="StructureDefinition-ADI-ADIConsentPermit" name="ADI Healthcare Agent Consent Permit"/>
 <artifact id="StructureDefinition/ADI-HealthcareAgentParticipant" key="StructureDefinition-ADI-HealthcareAgentParticipant" name="ADI Healthcare Agent Participant"/>
 <artifact id="StructureDefinition/ADI-Jurisdiction" key="StructureDefinition-ADI-Jurisdiction" name="ADI Jurisdiction"/>
@@ -68,7 +68,7 @@
 <artifact id="StructureDefinition/adi-documentation-absent-reason" key="StructureDefinition-adi-documentation-absent-reason" name="Advance Directive Absent Reason"/>
 <artifact deprecated="true" id="ValueSet/PADIAdvanceDirectiveCategoriesVS" key="ValueSet-PADIAdvanceDirectiveCategoriesVS" name="Advance Directive Categories"/>
 <artifact deprecated="true" id="StructureDefinition/padi-attestationInformation-extension" key="StructureDefinition-padi-attestationInformation-extension" name="Attestation Information"/>
-<artifact id="ValueSet/ADINotaryAndWitnessAttesterRoleTypeVS" key="ValueSet-PADIAttesterRoleTypeVS" name="Attester Role"/>
+<artifact deprecated="true" id="ValueSet/ADIAttesterRoleTypeVS" key="ValueSet-PADIAttesterRoleTypeVS" name="Attester Role"/>
 <artifact deprecated="true" id="StructureDefinition/padi-authorization-extension" key="StructureDefinition-padi-authorization-extension" name="Authorization"/>
 <artifact id="SearchParameter/Bundle-composition" key="SearchParameter-Bundle-composition" name="Bundle-composition"/>
 <artifact id="SearchParameter/Bundle-identifier" key="SearchParameter-Bundle-identifier" name="Bundle-identifier"/>
@@ -85,6 +85,10 @@
 <artifact id="StructureDefinition/adi-clause-extension" key="StructureDefinition-padi-clause-extension" name="Clause"/>
 <artifact deprecated="true" id="ValueSet/ADIConsentTypeVS" key="ValueSet-PADIConsentTypeVS" name="Consent Type"/>
 <artifact id="SearchParameter/Consent-id" key="SearchParameter-Consent-id" name="Consent-id"/>
+<artifact id="Composition/ConsentExample1A-NoHealthcareAgentAssigned" key="Composition-ConsentExample1A-NoHealthcareAgentAssigned" name="ConsentExample1A - LW form with no Healthcare Agent Section in the ADI Composition."/>
+<artifact id="Consent/ConsentExample2-Smith-Johnson-BasePermits" key="Consent-ConsentExample2-Smith-Johnson-BasePermits" name="ConsentExample2-Smith-Johnson-BasePermits"/>
+<artifact id="Consent/ConsentExample3-Smith-Johnson-ExtendedPermits" key="Consent-ConsentExample3-Smith-Johnson-ExtendedPermits" name="ConsentExample3-Smith-Johnson-ExtendedPermits"/>
+<artifact id="Consent/ConsentExample4-Smith-Johnson-PermitAndDeny" key="Consent-ConsentExample4-Smith-Johnson-PermitAndDeny" name="ConsentExample4-Smith-Johnson-PermitAndDeny"/>
 <artifact deprecated="true" id="StructureDefinition/padi-contextualValue-extension" key="StructureDefinition-padi-contextualValue-extension" name="Contextual Value"/>
 <artifact id="StructureDefinition/adi-dataEnterer-extension" key="StructureDefinition-padi-dataEnterer-extension" name="Data Enterer"/>
 <artifact deprecated="true" id="StructureDefinition/adi-document-location" key="StructureDefinition-adi-document-location" name="Document Location"/>
@@ -113,7 +117,7 @@
 <artifact id="SearchParameter/DocumentReference-status" key="SearchParameter-DocumentReference-status" name="DocumentReference-status"/>
 <artifact id="SearchParameter/DocumentReference-subject" key="SearchParameter-DocumentReference-subject" name="DocumentReference-subject"/>
 <artifact id="SearchParameter/DocumentReference-type" key="SearchParameter-DocumentReference-type" name="DocumentReference-type"/>
-<artifact id="ValueSet/ADIDocumentationTypeVS" key="ValueSet-PADIDocumentationTypeVS" name="Documentation Types"/>
+<artifact deprecated="true" id="ValueSet/ADIDocumentationTypeVS" key="ValueSet-PADIDocumentationTypeVS" name="Documentation Types"/>
 <artifact deprecated="true" id="StructureDefinition/adi-effective-date-extension" key="StructureDefinition-padi-effective-date-extension" name="Effective Date"/>
 <artifact id="StructureDefinition/adi-enclosedPrecondition-extension" key="StructureDefinition-adi-enclosedPrecondition-extension" name="Enclosed Precondition"/>
 <artifact id="Practitioner/Example-Kyle-Anydoc-Practitioner" key="Practitioner-Example-Kyle-Anydoc-Practitioner" name="Example-Kyle-Anydoc-Practitioner"/>
@@ -179,9 +183,9 @@
 <artifact id="Endpoint/Example-Smith-Johnson-Endpoint2" key="Endpoint-Example-Smith-Johnson-Endpoint2" name="Example-Smith-Johnson-Endpoint2"/>
 <artifact id="RelatedPerson/Example-Smith-Johnson-HealthcareAgent1" key="RelatedPerson-Example-Smith-Johnson-HealthcareAgent1" name="Example-Smith-Johnson-HealthcareAgent1"/>
 <artifact id="RelatedPerson/Example-Smith-Johnson-HealthcareAgent2" key="RelatedPerson-Example-Smith-Johnson-HealthcareAgent2" name="Example-Smith-Johnson-HealthcareAgent2"/>
-<artifact id="RelatedPerson/Example-Smith-Johnson-HealthcareAgent3" key="RelatedPerson-Example-Smith-Johnson-HealthcareAgent3" name="Example-Smith-Johnson-HealthcareAgent3"/>
+<artifact deprecated="true" id="RelatedPerson/Example-Smith-Johnson-HealthcareAgent3" key="RelatedPerson-Example-Smith-Johnson-HealthcareAgent3" name="Example-Smith-Johnson-HealthcareAgent3"/>
 <artifact id="Consent/Example-Smith-Johnson-HealthcareAgentConsent" key="Consent-Example-Smith-Johnson-HealthcareAgentConsent" name="Example-Smith-Johnson-HealthcareAgentConsent"/>
-<artifact id="Consent/Example-Smith-Johnson-HealthcareAgentConsent-Deny" key="Consent-Example-Smith-Johnson-HealthcareAgentConsent-Deny" name="Example-Smith-Johnson-HealthcareAgentConsent-Deny"/>
+<artifact deprecated="true" id="Consent/Example-Smith-Johnson-HealthcareAgentConsent-Deny" key="Consent-Example-Smith-Johnson-HealthcareAgentConsent-Deny" name="Example-Smith-Johnson-HealthcareAgentConsent-Deny"/>
 <artifact id="Consent/Example-Smith-Johnson-HealthcareAgentConsent-Permit" key="Consent-Example-Smith-Johnson-HealthcareAgentConsent-Permit" name="Example-Smith-Johnson-HealthcareAgentConsent-Permit"/>
 <artifact id="Consent/Example-Smith-Johnson-HealthcareAgentConsent2" key="Consent-Example-Smith-Johnson-HealthcareAgentConsent2" name="Example-Smith-Johnson-HealthcareAgentConsent2"/>
 <artifact id="RelatedPerson/Example-Smith-Johnson-Notary1" key="RelatedPerson-Example-Smith-Johnson-Notary1" name="Example-Smith-Johnson-Notary1"/>
@@ -257,6 +261,7 @@
 <artifact deprecated="true" id="ValueSet/PADIUponDeathPreferencesVS" key="ValueSet-PADIUponDeathPreferencesVS" name="Upon Death Preferences"/>
 <artifact id="StructureDefinition/adi-docVersionNumber-extension" key="StructureDefinition-padi-versionNumber-extension" name="Version Number"/>
 <artifact id="StructureDefinition/adi-witness-information-extension" key="StructureDefinition-adi-witness-information-extension" name="Witness Information"/>
+<artifact id="Organization/org-ED-Metro-Hospital" key="Organization-org-ED-Metro-Hospital" name="org-ED-Metro-Hospital"/>
 <page key="NA" name="(NA)"/>
 <page key="many" name="(many)"/>
 <page key="key_terms_and_acronyms" name="Appendix A - Key Terms and Acronyms"/>

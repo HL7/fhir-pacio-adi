@@ -66,7 +66,6 @@ Alias: $HL7AdataAbsentReason = http://terminology.hl7.org/CodeSystem/data-absent
 Alias: $VSACClauseType = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.14
 Alias: $VSACUponDeathPreferences = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.15
 
-Alias: $VSACADIHealthcareAgentParticipantRole = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1046.35
 Alias: $VSACADIAdvanceDirectiveCategories = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.11.20.9.69.4
 Alias: $VSACADIInterventionPreferencesEndOfLifeGrouping = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.9
 Alias: $VSACADIConsentActorRole = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1046.35
@@ -79,6 +78,7 @@ Alias: $VSACADIAdditionalPMOProceduresGrouping = http://cts.nlm.nih.gov/fhir/Val
 Alias: $VSACADIMedicallyAssistedNutritionOrderOptions = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.35
 Alias: $VSACADIMedicallyAssistedNutritionOrderOptionsGrouping = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.36
 Alias: $VSACCardiopulmonaryResuscitationOrderOptions = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.28
+Alias: $VSACHealthcareAgentOrProxyChoices = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1046.35
 Alias: $HealthGoalsGrouping = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.7
 Alias: $CardiopulmonaryResuscitationProceduresGrouping = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.31
 Alias: $VSACADIDocumentTypesGrouper = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.41
@@ -87,13 +87,16 @@ Alias: $VSACADIPMODocumentTypes = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.
 Alias: $VSACADIWitnessCategory = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.21
 Alias: $VSACPersonalAndLegalRelationshipRoleType = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113883.11.20.12.1
 Alias: $VSACAnswerSetWithYesNoAndUnknowns = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1267.16
+Alias: $VSACHospiceOrPalliativeCareEnrollmentIndicator = https://cts.nlm.nih.gov/fhir/res/ValueSet/2.16.840.1.113762.1.4.1115.42 
 
 // Standard extension aliases
 Alias: $data-absent-reason = http://terminology.hl7.org/CodeSystem/data-absent-reason
+Alias: $HL7ListEmptyReason = http://terminology.hl7.org/CodeSystem/list-empty-reason
 Alias: $additional-binding = http://hl7.org/fhir/tools/StructureDefinition/additional-binding
+Alias: $ADINoHealthcareAgentIncludedReason = https://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1240.2
 
 Alias: $VSACADIAdvanceDirectiveCategoriesGrouper = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.25
-Alias: $VSACADIDecisionalCapacity = https://cts.nlm.nih.gov/fhir/res/ValueSet/2.16.840.1.113762.1.4.1115.49 // http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1240.1 // MLT20250610: replace with the VSAC subset once provided.
+Alias: $VSACADIDecisionalCapacity = https://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1115.49 // http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1240.1 // MLT20250610: replace with the VSAC subset once provided.
 Alias: $VSACADIRationaleForTreatment = http://cts.nlm.nih.gov/fhir/ValueSet/2.16.840.1.113762.1.4.1047.358
 
 Alias: $endpoint-connection-type = http://terminology.hl7.org/CodeSystem/endpoint-connection-type

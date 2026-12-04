@@ -19,8 +19,6 @@ Usage: #example
 * entry[=].resource = Example-Smith-Johnson-HealthcareAgent1
 * entry[+].fullUrl = "http://www.example.org/fhir/RelatedPerson/Example-Smith-Johnson-HealthcareAgent2"
 * entry[=].resource = Example-Smith-Johnson-HealthcareAgent2
-* entry[+].fullUrl = "http://www.example.org/fhir/RelatedPerson/Example-Smith-Johnson-HealthcareAgent3"
-* entry[=].resource = Example-Smith-Johnson-HealthcareAgent3
 * entry[+].fullUrl = "http://www.example.org/fhir/Consent/Example-Smith-Johnson-HealthcareAgentConsent"
 * entry[=].resource = Example-Smith-Johnson-HealthcareAgentConsent
 * entry[+].fullUrl = "http://www.example.org/fhir/CarePlan/Example-Smith-Johnson-PreferenceCarePlan1"
@@ -165,8 +163,8 @@ Usage: #example
 * subject = Reference(Example-Smith-Johnson-Patient1)
 * date = "2021-03-29T14:25:34-05:00"
 * author = Reference(Example-Smith-Johnson-Patient1)
-* attester.mode = #personal
-* attester.party = Reference(Example-Smith-Johnson-Patient1)
+* attester[personal_attester].mode = #personal
+* attester[personal_attester].party = Reference(Example-Smith-Johnson-Patient1)
 * title = "Personal Advance Care Plan"
 
 * custodian = Reference(Example-Smith-Johnson-OrganizationCustodian1)
@@ -223,11 +221,7 @@ Usage: #example
 
 </div>"
 
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-Notary1)
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgent1)
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgent2)
-* section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgentConsent)
-// will need to add HCA authority when the profile is created
+* section[healthcare_agent].entry[+] = Reference(ConsentExample4-Smith-Johnson-PermitAndDeny)
 
 
 * section[gpp_personal_care_experience].title = "Patient Goals, Preferences, and Priorities for Care Experience"
@@ -413,7 +407,9 @@ Usage: #example
 
 * active = true
 * patient = Reference(Example-Smith-Johnson-Patient1)
-* relationship = $HL7RoleCode#SON "natural son"
+* relationship[healthcare-agent-type][+] = $HL7RoleCode#DPOWATT
+* relationship[healthcare-agent-type][=] = $HL7RoleCode#SONC "son"
+* relationship[healthcare-agent-ordinality] = $LOINC#75783-1 "Primary healthcare agent [Reported]"
 
 * name[0].family = "Johnson"
 * name[0].given[0] = "Charles"
@@ -421,8 +417,6 @@ Usage: #example
 * telecom[0].system = #email
 * telecom[0].value = "CharlesSJ@example.com"
 * telecom[0].use = #home
-
-
 
 Instance: Example-Smith-Johnson-HealthcareAgent2
 InstanceOf: ADIHealthcareAgentParticipant
@@ -441,7 +435,9 @@ Usage: #example
 * active = true
 * patient = Reference(Example-Smith-Johnson-Patient1)
 //* relationship[0] = $LOINC#75784-9 "First alternate healthcare agent - Reported"
-* relationship[0] = $HL7RoleCode#DAU "natural daughter"
+* relationship[healthcare-agent-type][+] = $HL7RoleCode#DPOWATT
+* relationship[healthcare-agent-type][=] = $HL7RoleCode#DAUINLAW "daughter in-law"
+* relationship[healthcare-agent-ordinality] = $LOINC#75784-9 "First alternate healthcare agent [Reported]"
 
 * name[0].family = "Johnson"
 * name[0].given[0] = "Debra"
@@ -464,17 +460,17 @@ Usage: #example
 
 * active = true
 * patient = Reference(Example-Smith-Johnson-Patient1)
+* relationship[healthcare-agent-type] = $HL7RoleCode#HPOWATT "healthcare power of attorney"
+* relationship[healthcare-agent-ordinality] = $LOINC#75785-6 "Second alternate healthcare agent [Reported]"
 
 * name[0].family = "Xavier"
 * name[0].given[0] = "Charles"
 * name[0].text = "Xavier, Charles"
 * telecom[0].system = #email
-* telecom[0].value = "Chales@example.com"
+* telecom[0].value = "Charles@example.com"
 * telecom[0].use = #work
 
 
-
-// TODO update text
 Instance: Example-Smith-Johnson-HealthcareAgentConsent
 InstanceOf: ADIHealthcareAgentConsentPermit
 Description: "Example Patient Smith-Johnson Healthcare Agent Consent"
@@ -493,8 +489,8 @@ Usage: #example
 
 * provision.actor[+].role = $LOINC#75783-1 "Primary healthcare agent [Reported]"
 * provision.actor[=].reference = Reference(Example-Smith-Johnson-HealthcareAgent1)
-* provision.actor[+].role = $LOINC#75784-9 "First alternate healthcare agent [Reported]"
-* provision.actor[=].reference = Reference(Example-Smith-Johnson-HealthcareAgent3)
+// * provision.actor[+].role = $LOINC#75784-9 "First alternate healthcare agent [Reported]"
+// * provision.actor[=].reference = Reference(Example-Smith-Johnson-HealthcareAgent2)
 
 * provision.action[+] = ADIHCADecisionsCS#intubation "Intubation"
 * provision.action[+] = ADIHCADecisionsCS#tube-feeding "Tube feeding"
@@ -1115,7 +1111,7 @@ Usage: #example
 * subject = Reference(Example-Smith-Johnson-Patient1)
 * date = "2021-03-29T14:25:34.001-05:00"
 * author = Reference(Example-Smith-Johnson-Patient1)
-* authenticator = Reference(Example-Smith-Johnson-OrganizationCustodian1)
+// * authenticator = Reference(Example-Smith-Johnson-OrganizationCustodian1)
 * custodian = Reference(Organization/Example-Smith-Johnson-OrganizationCustodian1)
 * description = "Personal Advance Care Plan"
 * securityLabel.coding[0] = http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N "normal"
@@ -1159,7 +1155,7 @@ Usage: #example
 
 * date = "2015-11-05T15:52:20.000+00:00"
 * author = Reference(Example-Smith-Johnson-Patient1)
-* authenticator = Reference(Example-Smith-Johnson-OrganizationCustodian1)
+// * authenticator = Reference(Example-Smith-Johnson-OrganizationCustodian1)
 * custodian = Reference(Example-Smith-Johnson-OrganizationAssembler1)
 * description = "Living Will"
 * securityLabel.coding[0] = http://terminology.hl7.org/CodeSystem/v3-Confidentiality#N "normal"
