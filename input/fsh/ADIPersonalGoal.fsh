@@ -2,7 +2,7 @@ Profile: ADIPersonalGoal
 Parent: $USCoreGoal
 Id: ADI-PersonalGoal
 Title: "ADI Personal Goal"
-Description: "This profile is a statement that presents the author's personal health and treatment goals that are pertinent when planning their care."
+Description: "This profile represents a person's own health or treatment goals to inform care planning and support goal-concordant care."
 
 * category ^slicing.discriminator.type = #value 
 * category ^slicing.discriminator.path = "$this"
