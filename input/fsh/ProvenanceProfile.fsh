@@ -3,7 +3,7 @@ Profile: ADIProvenance
 Parent: $USCoreProvenance
 Id: ADI-Provenance
 Title: "ADI Provenance"
-Description: "Information-sharing provenance for use in 2 scenarios: 1) finding out who retrieved the ADI information when captured and 2) who fetched and sent the provenance information associated with advance directive interoperability data."
+Description: "This profile represents provenance information associated with the retrieval and sharing of advance healthcare directive information, supporting traceability of the parties involved in those activities. The profile does not currently constrian what activities need to be tracked for this use case. Implementers may explore providing traceability for who has retrieved an advance healthcare document (and when) as well as who created or updated the status of a document (and when). Note:  Use of the Provenance Resource to represent signature information is a future consideration."
 
 * agent contains
     ProvenanceAssembler 0..1 MS
