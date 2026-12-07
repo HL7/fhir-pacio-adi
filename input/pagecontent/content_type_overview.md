@@ -88,7 +88,13 @@ Advance healthcare decision documents may take several forms, including scanned 
 
 This implementation guide is designed to guide a range of digitization levels, ranging from scanned documents to fully discrete FHIR documents. Some types of advance healthcare directive documents can be more digitized than others. For example, PMOs need to have more structured data than person-authored advance healthcare directives which contain more free-text care preferences.This is described in more detail in the [ADI FHIR Document Structure](content_type_overview.html#adi-fhir-document-structure) section.
 
-The diagram below further illustrates how these documents are organized. The FHIR `DocumentReference` resource is used for "indexing" of documents, similar to the way a library uses a card catalog to index books based on different search criteria, for example, by title, author, date, or classification code.  The DocumentReference can be used in the same way for searching and finding documents with specific attributes such as type of document, subject (e.g., patient), author, dates.  These attributes are provided in the metadata of the DocumentReference so that the actual documents do not have to be accessed for most common searches.  A complete list of search capabilities on DocumentReference can be found in the [Search Parameters](search_parameters.html#adi-documentreference-documentreference) section.
+The diagram below shows how DocumentReference resource structures are used to organize information related to a single logical document. 
+
+The FHIR DocumentReference resource is used to "index" a single logical document, similar to the way a library uses a card catalog to index books based on different search criteria, for example, by title, author, date, or classification code. The DocumentReference can be used in the same way for searching and finding documents with specific attributes such as type of document, subject (e.g., patient), author, dates. These attributes are provided in the metadata of the DocumentReference so that the actual documents do not have to be accessed for most common searches. A complete list of search capabilities on DocumentReference can be found in the [Search Parameters](search_parameters.html#adi-documentreference-documentreference) section.
+
+Each DocumentReference may offer the indexed document in different available formats. For example, the document may be available in a pdf format, CDA format or FHIR Document format, enabling the document recipient to retrieve its preferred format for information processing. 
+
+Additionally, DocumentReference resources are used to locate prior "replaced" versions of a document or to access the digital signature page associated with the document. 
 
 <p align="center">
     <object data="ADI_profile_resource_relationships3.svg" type="image/svg+xml" width="70%"></object>
@@ -104,7 +110,7 @@ There is movement within the FHIR community to begin using the Provenance resour
     </p>
 </blockquote>
 
-#### Utilizing Minimally Structured Documents
+#### Utilizing Minimally Structured Documents That Start with a Source Form of the Document
 
 The ADI document types follow an approach which initially supports the minimal amount of required structured data. Under this approach, the native Source Form of the document is always included in the initial section of the Composition. The Source Form section is the section in the Composition resource where `section.code` equals `Composition.type`. The Source Form Section includes the Binary representation (The Source Form entry) of the source document information as it was operated on by individuals involved in the completion of the document. The Source Form Entry also may include additional machine processable data about the jurisdiction associated with the Source Form, its copyright holder, or other identifying information use as a Source Form designation established by the local jurisdiction, such as "Louisiana LaPOST".
 
@@ -120,12 +126,19 @@ Reference the IG section, [Advance Directive Structure Requirements](formal_spec
 ##### Minimally Structured Documents: A Better Implementation Approach
 Minimally Structured Documents enable an optimizable Progressive Structuring design which supports Progressive Interoperability. Healthcare interoperability has long presented implementers with an uncomfortable choice. Unstructured documents faithfully preserve the complete human-readable clinical story but expose little information for machine processing. Fully structured documents maximize computable content but require substantial implementation effort and the resulting rendered information feels unfamiliar for human users. Minimally Structured Documents provide a practical middle ground by preserving the native source form within a structured document framework and requiring the minimal structured data needed to support downstream workflows and clinical decisions by meeting implementers where they are today. Rather than treating interoperability as an all or nothing proposition to be achieved in a single leap, the Minimally Structured Documents approach offers optimal evolution through Progressive Interoperability. This incremental approach reduces implementation risk while steadily increasing interoperability, computable value, and practical utility over time. It is an intermediate goal as implementers increase the amount of structured data as it adds value.
 
-#### Handling Expiration Dates
-ADI documents should have a time period whereby the patient preferences or the PMOs are legally valid. These are indicated by expiration dates within the `Person-Authored Composition` and `PMO Composition` profiles as such:
-* the start date for the AD:        `Composition.date`
-* the expiration date for the AD:   `Composition:extension:ExpirationDateExtension`
+#### Handling Document Completion and Expiration Dates
+Handling Document Completion and Expiration Dates
+ADI documents have a time period whereby the patient preferences or the PMOs are legally valid. 
 
-These expiration dates apply to the whole document, and does not apply to the notion of trial periods for the PMO.
+The start of the valid period begins when all required signatures are completed. That point in time is considered the "effective date" of the document is represented in the Composition.date element. 
+
+If the document includes an expiration date it is represented in the Composition:extension:ExpirationDateExtension element. Expiration dates apply to the document as a whole. They do not represent the notion of "trial period" for intervention acts covered in a PMO.
+
+The valid period for a document is included as metadata about the document in DocumentReference.context.period.start and context.period.end.
+
+DocumentReference.date represents the instant when the DocumentReference is created. The Composition.date is carried in the DocumentReference in the content.attachment.creation dateTime element. 
+
+
 
 <!-- 
 #### ADI Encounter-centric Patient Instructions Document Structure
@@ -150,8 +163,14 @@ In order to accurate represent the semantic content contained in Advance Healthc
 #### Observation Resource Is Used for Patient Preferences
 Use of FHIR Observation Resource to express Care Experience Preferences: Care experience preferences captured for an individual are semantically represented as Observations. This information exists to inform the care team who is providing care for the individual what is meaningful or important to the person, from a personal or spiritual or cultural perspective. This type of person-authored information is documented using Observations with semantic coding and are typically not conditional in nature.
 
-#### Consent Resource Is Used to express Healthcare Agents
-The FHIR Consent Resource delegates rights to an individual person, or patient, has named who is to make care and treatment decisions on their behalf if the person, or patient, is unable to do so themselves at some point, due to health status. The delegation of medical and treatment decision-making involves use of "consent" as the person, or patient, agrees or consents to someone other than themselves to be able to interact with the care team on their behalf, decide on medical and treatment decisions, decide on sites of care where treatment is to be received, and otherwise act on their behalf in alignment with what is known about them based on their beliefs, values, personality, and other informing factors that the named designee believes are in the person's best interests.
+#### Consent Resource Is Used to express the appointment of Healthcare Agents
+The FHIR Consent Resource is used to model the delegation of healthcare decision-making rights to an individual the person has named. The healthcare agent(s) are permitted make care and treatment decisions on the person's behalf if the person (i.e. patient)  is unable to do so themselves at some point, due to health status. The delegation of medical and treatment decision-making involves use of "consent" as the person provides permission for someone other than themselves to interact with the care team on their behalf, decide on medical and treatment decisions, decide on sites of care where treatment is to be received, and otherwise act on their behalf in alignment with what is known about them based on their beliefs, values, personality, and other informing factors that the named designee believes are in the person's best interests.
+
+Some Person-Authored Advance Healthcare Directive source forms, such as a Living Will, may not include a Healthcare Agent Appointment section. Digital representation of this document type requires the health agent appointment section to be included as structured information. Therefore, the emptyReason element is used in the section to explicitly indicate that the section contains no information from the Source Form.
+
+Also, in some Advance Healthcare Directive document types, a person can explicitly document that they have elected not to appointed a healthcare agent. This is indicated explicitly with a dataAbsentReason. 
+
+When appointing a Healthcare Agent, the person is permitting the appointed healthcare agent(s) to have the usual power of healthcare decision making for the relevant jurisdiction. It also is possible for the powers granted to the healthcare agent to be extended to cover other named activities or limited to deny decision making for specific activities.
 
 #### ServiceRequest Is Used to Express "Portable" Directives Ordered by a Physician Intended to Travel With the Patient
 The FHIR ServiceRequest Resource is used to communicate "portable medical orders" regarding treatment interventions. On paper, and within the ADI guidance, these orders are written by a practitioner and signed, and are typically also signed by the Patient or their health care designee. As these orders are not constrained to a single episode of care or encounter, but are instead intended to move across care settings in a persistent manner, the signing practitioner may not have authority to place an actual order in the receiving/treating EHR where the actual care is being provided. As these portable medical orders are indeed practitioner-authored medical orders related to treatment interventions, which have been captured by the care team and properly signed by a practitioner as appropriate to the originating jurisdiction, the contents found in ServiceRequests are actionable as intended when transitions in care occur. These orders are commonly known in the vernacular as a POLST, MOLST, DNR, DNAR and derivatives of those common labels. A POLST-type document may address many types of treatment intervention preferences, thereby containing many individual orders, whereas a DNR or DNAR represents a single order against use of CPR should the person be appropriate for that type of emergency intervention in the future. Each individual portable medical order within the document is represented as ServiceRequest with an intent of "directive". 
@@ -168,9 +187,7 @@ The FHIR Patient Resource is used to represent the person, or patient, who is th
 The FHIR RelatedPerson Resource is used to represent an individual who is being designated as the person's, or patient's, Healthcare Agent. This resource is also used to represent an individual who acts as a Witness or Notary when an advance healthcare directive is completed.
 
 #### PractitionerRole Is Used for Professional "Care Providers" Playing a Role in Document Creation and Completion
-The FHIR PractitionerRole Resource is used to represent a practitioner employed by a specific care organization who in involved in facilitating the creation, update or completion (including signing) of the completed portable medical order. `Practitioner` should never be used without the context of a `PractitionerRole`, which includes referencing the associated Organization and the role that the Practitioner plays at that organization.
-
-Professionals other than practitioners may also be involved in the creation or update of portable medical orders or advance directives as facilitators, who support the person, or patient, who is the subject of the document. The care team member facilitating or completing the document is represented using a FHIR Practitioner Resource, while the provider organization that employs that care team and practitioner is represented using a FHIR Organization Resource. 
+The FHIR PractitionerRole Resource is used to represent a practitioner employed by a specific care organization who in involved in facilitating the creation, update or completion (including signing) of the completed portable medical order. Professionals other than practitioners may also be involved in the creation or update of portable medical orders or advance directives as facilitators, who support the person, or patient, who is the subject of the document. The care team member facilitating or completing the document is represented using a FHIR Practitioner Resource, while the provider organization that employs that care team and practitioner is represented using a FHIR Organization Resource. 
 
 #### Practitioner Is Used to Represent Individuals Acting in a Professional Capacity as a Care Provider
 The FHIR Practitioner Resource is used to represent the individual care provider. Professions also may be involved as facilitators supporting a person to fill out a personal advance directive. 
@@ -179,7 +196,11 @@ The FHIR Practitioner Resource is used to represent the individual care provider
 The FHIR Organization Resource is used to represent the provider organization that is providing care to the person, or patient. The employer of the practitioner or facilitating care team member may also be expressed using the Organization Resource, if a portable medical order is the document being created, updated, or completed.
 
 #### Provenance Is Used to Record Relevant Activities Performed on the Document
-The FHIR Provenance Resource is used to record relevant actions taken on or for an advance healthcare directive document throughout the life-cycle of of the document.  This resource documents important elements such as authorship and verification of the directive, providing easily accessible transparent auditability for trust and integrity when measurement and clinical reliance are needed.  
+The FHIR Provenance Resource is used to record relevant actions taken on or for an advance healthcare directive document throughout the life-cycle of of the document. Access to Provenance Resources provides accessible transparent auditability for trust and integrity when measurement and clinical reliance are needed.
+
+The Provenance resource documents important elements such as authorship (Created/Updated action and associated author) and any of the revocation actions such as void, deprecate, or marked as entered-in-error. The current Provenance Profile doesn't constrain the coded vocabulary required for recording Provenance activities.
+
+For future consideration:  the use of Provenenance Resources to record signature information is under consider for a future version of this implmentation guide.
 
 #### Composition Is Used to Organize the Attested Source Form and Human Readable Content along with Associated Machine Processable Entries
 The FHIR Composition Resource is is used to hold and expose the attested content of the source form, and enable inclusion of computable data essential to usability and exchange between systems.
