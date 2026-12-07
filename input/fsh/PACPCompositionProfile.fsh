@@ -2,7 +2,7 @@ Profile: ADIPACPComposition
 Parent: ADICompositionHeader
 Id: ADI-PACPComposition
 Title: "ADI Person-Authored Composition"
-Description: "This Composition profile is used to represent a Person-Authored advance healthcare directive document. A Person-Authored advance healthcare directive document is categorized as a personal advance care plan (Personal ACP) document. This subset of advance healthcare directive documents expresses the person’s own preferences and consent to appoint a healthcare agent(s) and permit or deny the healthcare agent’s powers to make decisions when the person can’t communicate."
+Description: "This profile defines the structure and content of a person-authored advance healthcare directive document, such as a personal advance care plan or mental health advance directive. It supports communicating the person's goals, preferences, and priorities for care, as well as any healthcare agent appointments and associated decision-making authority."
 
 * author only Reference($USCorePatient)
 * attester 1..* MS
