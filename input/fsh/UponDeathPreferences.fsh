@@ -2,7 +2,7 @@ Profile: ADIUponDeathPreference
 Parent: Observation
 Id: ADI-UponDeathPreferences
 Title: "ADI Upon Death Preferences"
-Description: "This profile is used to represent the author's thoughts about preferences upon death."
+Description: "This profile represents a person's preferences regarding arrangements or actions to be taken upon their death."
 
 * text 1..1 MS
 * status = #final
