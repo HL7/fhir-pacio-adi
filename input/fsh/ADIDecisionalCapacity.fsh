@@ -2,7 +2,7 @@ Profile: ADIDecisionalCapacity
 Parent: $USCoreSimpleObservation
 Id: ADI-DecisionalCapacity
 Title: "ADI Decisional Capacity"
-Description: "This profile is used to represent a patient's decisional capacity for medical decision-making."
+Description: "This profile represents an assessment of a person's capacity to make healthcare decisions."
 
 * ^experimental = false
 
