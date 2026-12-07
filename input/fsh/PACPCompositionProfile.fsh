@@ -57,7 +57,7 @@ Description: "This Composition profile is used to represent a Person-Authored ad
 * section[healthcare_agent].entry only Reference(ADIHealthcareAgentConsentPermit)
 * section[healthcare_agent].emptyReason from $ADINoHealthcareAgentIncludedReason (required)
 * section[healthcare_agent].emptyReason ^short = "This is only MS (must support) if the document types are supported."
-* section[healthcare_agent] obeys HCA-section-entries
+// * section[healthcare_agent] obeys HCA-section-entries
 // TODO add guidance around this emptyReason element
 // TODO add invariant stating that if entry exists, then agent Consent must exist
 
@@ -120,50 +120,3 @@ Description: "This Composition profile is used to represent a Person-Authored ad
 * section[administrative_information].code 1..1 
 * section[administrative_information].code = $LOINC#107904-5 // replace the section LOINC with 107904-5?
 
-
-
-
-
-/*
-Invariant:  HCA-section-entries0
-Description: "0 - If healthcare agent section entry exists, then the HCA consent entry and HCA RelatedPerson entry must exist"
-//Expression: "entry.exists() implies (entry.where($this is Consent).exists() and entry.where($this is RelatedPerson).exists())"
-Expression: "entry.exists().not()"
-//Expression: "entry.resolve() is Consent" fail
-Severity:   #error
-
-
-
-Invariant:  HCA-section-entries1
-Description: "1 -If healthcare agent section entry exists, then the HCA consent entry and HCA RelatedPerson entry must exist"
-//Expression: "entry.exists() implies (entry.where($this is Consent).exists() and entry.where($this is RelatedPerson).exists())"
-Expression: "entry.where($this.resolve() is Consent)"
-Severity:   #error
-
-
-
-Invariant:  HCA-section-entries2
-Description: "2 - If healthcare agent section entry exists, then the HCA consent entry and HCA RelatedPerson entry must exist"
-//Expression: "entry.exists() implies (entry.where($this is Consent).exists() and entry.where($this is RelatedPerson).exists())"
-Expression: "entry.where($this.resolve() is RelatedPerson)"
-Severity:   #error
-
-*/
-
-Invariant:  HCA-section-entries
-Description: "If healthcare agent section entry exists, then the HCA consent entry and HCA RelatedPerson entry must exist"
-//Expression: "entry.exists() implies (entry.where($this is Consent).exists() and entry.where($this is RelatedPerson).exists())"
-Expression: "entry.exists().not() or (entry.where($this.resolve() is Consent).exists() and entry.where($this.resolve() is RelatedPerson).exists())"
-Severity:   #error
-
-Invariant: HCA-section-cardinality
-Description: "If the PACP Composition document type is equal to Power of attorney (64298-3), Patient Personal advance care plan (81334-5), or Power of attorney and Living will (92664-2), then the PACP Composition requires one and only one healthcare agent section slice with code = 81335-2 (Patient Healthcare agent)"
-Expression: "(type.coding.where(code = '64298-3').exists().not() and type.coding.where(code = '81334-5').exists().not() and type.coding.where(code = '92664-2').exists().not()) or section.where(code.coding.where(code = '81335-2').exists()).count() = 1"
-Severity:   #error
-
-Invariant: HCA-section-emptyReason-required
-Description: "section[healthcare_agent].emptyReason is required if section[healthcare_agent] is present and there are no entries."
-// Expression: "section.where(code.coding.where(code = '81335-2')).exists().not() or section.where(code.coding.where(code = '81335-2')).entry.count() > 0 or section.where(code.coding.where(code = '81335-2')).emptyReason.exists()"
-// Expression: "section.code.coding.where(code = '81335-2').exists().not() or section.code.coding.where(code = '81335-2').count() > 0 or section.emptyReason.exists()"
-Expression: "section.where(code.coding.where(code = '81335-2').exists()).exists().not() or section.where(code.coding.where(code = '81335-2').exists()).entry.count() > 0 or section.where(code.coding.where(code = '81335-2').exists()).emptyReason.exists()"
-Severity:   #error
