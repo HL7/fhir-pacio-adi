@@ -182,8 +182,7 @@ Usage: #example
 * section[advance_directive_source_form].extension[ADISourceFormJurisdiction].valueCodeableConcept = $USPSCodes#MI "Michigan"
 * section[advance_directive_source_form].entry[0] = Reference(Binary/Example-Stub-SourceForm-Smith-Johnson-Binary)
 
-* section[healthcare_agent].title = "Appointment of a Primary Healthcare Agent and Alternate Healthcare Agents"
-* section[healthcare_agent].code = $LOINC#81335-2 "Healthcare Agent"
+* section[healthcare_agent].title = "Healthcare Agent Consents"
 * section[healthcare_agent].text.status = #additional
 * section[healthcare_agent].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
 

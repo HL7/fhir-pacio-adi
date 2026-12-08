@@ -45,7 +45,6 @@ The authorized personal representative appointed as healthcare agents are refere
 
 * provision.type 1..1 MS
 * provision.period 
-//[TODO] do we need to support and require provision.actor for all HCA's?
 * provision.actor 1..* MS
 
 
@@ -105,12 +104,3 @@ Expression: "(scope.coding.where(code = '81377-4').exists() and provision.type =
 Severity:   #error
 */
 
-Invariant: HCA-consent-category
-Description: "Category must have a ConsentCategory of 'acd'"
-Expression: "category.coding.where(code = 'acd').exists()"
-Severity:   #error
-
-Invariant: HCA-provision-purpose
-Description: "Provision purpose must have a purpose of 'PWATRNY'"
-Expression: "provision.purpose.exists().not() or provision.purpose.where(code = 'PWATRNY').exists()"
-Severity:   #error

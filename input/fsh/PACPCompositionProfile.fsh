@@ -52,14 +52,13 @@ Description: "This Composition profile is used to represent a Person-Authored ad
 
 * section[healthcare_agent].title 1..1 MS
 * section[healthcare_agent].code 1..1 
-* section[healthcare_agent].code = $LOINC#81335-2
+* section[healthcare_agent].code = $LOINC#81335-2 "Patient Healthcare agent"
 * section[healthcare_agent].entry 
 * section[healthcare_agent].entry only Reference(ADIHealthcareAgentConsentPermit)
 * section[healthcare_agent].emptyReason from $ADINoHealthcareAgentIncludedReason (required)
 * section[healthcare_agent].emptyReason ^short = "This is only MS (must support) if the document types are supported."
-// * section[healthcare_agent] obeys HCA-section-entries
+* section[healthcare_agent] obeys HCA-section-emptyReason-required
 // TODO add guidance around this emptyReason element
-// TODO add invariant stating that if entry exists, then agent Consent must exist
 
 * section[gpp_for_certain_health_condition] ^short = "Preference care plans defined for specific situations and/or conditions"
 * section[gpp_for_certain_health_condition] ^definition = "The section defines Goals, Preferences, and Priorities of the person under certain health conditions.  In this section, the CarePlan resource provides a construct by which the identified personal values and preferences for treatment can be integrated into the plan of care which acts, from a workflow or process perspective, as the roadmap for care delivery and treatment. "
@@ -85,13 +84,6 @@ Description: "This Composition profile is used to represent a Person-Authored ad
 * section[gpp_upon_death].entry 
 * section[gpp_upon_death].entry only Reference(ADIPersonalInterventionPreference or ADIPersonalPrioritiesOrganizer or ADIAutopsyObservation or ADIOrganDonationObservation or ADIPersonalGoal or ADIUponDeathPreference)
 
-// ******* Advance Directive Source Form Section ********       // mlt_20260317: moved AD Source Form Section to Composition Header since this is relevant to all types of advance directive documents, not just PACP.
-// * section[advance_directive_source_form] ^short = "Advance directive source form"
-// * section[advance_directive_source_form].title 1..1 MS
-// * section[advance_directive_source_form].code 1..1 MS
-// * section[advance_directive_source_form].code = ADITempCS#advance_directive_source_form
-// * section[advance_directive_source_form].entry only Reference(ADISourceFormInformation)
-
 * obeys Composition-section-code-equals-type
 
 // ******* PACP Additional Documentation Section ********
@@ -109,7 +101,6 @@ Description: "This Composition profile is used to represent a Person-Authored ad
 * section[witness_and_notary].title 1..1 MS
 * section[witness_and_notary].code 1..1 
 * section[witness_and_notary].code = $LOINC#81339-4
-// TODO DWH - Add short description "Witness and notary statement" to ClauseExtension
 
 * section[witness_and_notary].entry only Reference(ADIWitness or ADINotary)
 
@@ -118,5 +109,5 @@ Description: "This Composition profile is used to represent a Person-Authored ad
 * section[administrative_information] ^short = "Administrative information associated with this personal advance care plan"
 * section[administrative_information].title 1..1 MS
 * section[administrative_information].code 1..1 
-* section[administrative_information].code = $LOINC#107904-5 // replace the section LOINC with 107904-5?
+* section[administrative_information].code = $LOINC#107904-5 
 

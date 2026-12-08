@@ -53,8 +53,7 @@ Description: "Betsy Smith-Johnson MHAD Composition Example"
 
 * section[healthcare_agent].entry[+] = Reference(Example-Smith-Johnson-HealthcareAgentConsent2)
 
-* section[healthcare_agent].title = "Appointment of a Primary Healthcare Agent and Alternate Healthcare Agents"
-* section[healthcare_agent].code = $LOINC#81335-2 "Healthcare Agent"
+* section[healthcare_agent].title = "Healthcare Agent Consents"
 * section[healthcare_agent].text.status = #additional
 * section[healthcare_agent].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
 <p>I am appointing my son, Charles Johnson, as my healthcare agent</p>
