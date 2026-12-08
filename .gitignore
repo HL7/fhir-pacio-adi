@@ -6,5 +6,13 @@ Thumbs.db
 /template
 /temp
 
-_genonce.bat
+/_build.bat
+/_build.new.bat
+/_build.sh
+/_gencontinuous.bat
+/_gencontinuous.sh
+/_genonce.bat
+/_genonce.sh
+/_updatePublisher.bat
+/_updatePublisher.sh
 /.vscode
