@@ -8,6 +8,18 @@ GitHub will automatically trigger a new build whenever a change is commited.
 *Note: a build takes 2-3 minutes to complete. You should see a notification at https://chat.fhir.org/#narrow/stream/179297-committers.2Fnotification.
 *
 
+### Build locally
+
+Download `publisher.jar` from the [HL7 IG Publisher releases](https://github.com/HL7/fhir-ig-publisher/releases) into `input-cache/`, which Git ignores. Install Java, SUSHI, and Jekyll as described in the [FHIR IG authoring guidance](https://build.fhir.org/ig/FHIR/ig-guidance/using-templates.html).
+
+Run this command from the repository root.
+
+```sh
+java -jar input-cache/publisher.jar -ig .
+```
+
+Open `output/index.html` to view the guide and `output/qa.html` to review validation results.
+
 ### Find your rendered IG automatically available at
 
 https://build.fhir.org/ig/HL7/pacio-adi/
