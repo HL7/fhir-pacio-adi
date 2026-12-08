@@ -22,3 +22,13 @@ Description: "section[healthcare_agent].emptyReason is required if section[healt
 // Expression: "section.code.coding.where(code = '81335-2').exists().not() or section.code.coding.where(code = '81335-2').count() > 0 or section.emptyReason.exists()"
 Expression: "section.where(code.coding.where(code = '81335-2').exists()).exists().not() or section.where(code.coding.where(code = '81335-2').exists()).entry.count() > 0 or section.where(code.coding.where(code = '81335-2').exists()).emptyReason.exists()"
 Severity:   #error
+
+Invariant: HCA-consent-category
+Description: "Category must have a ConsentCategory of 'acd'"
+Expression: "category.coding.where(code = 'acd').exists()"
+Severity:   #error
+
+Invariant: HCA-provision-purpose
+Description: "Provision purpose must have a purpose of 'PWATRNY'"
+Expression: "provision.purpose.exists().not() or provision.purpose.where(code = 'PWATRNY').exists()"
+Severity:   #error
