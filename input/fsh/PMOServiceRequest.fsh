@@ -2,7 +2,7 @@ Profile: ADIPMOServiceRequest
 Parent: $USCoreServiceRequest
 Id: ADI-PMOServiceRequest
 Title: "ADI PMO ServiceRequest"
-Description: "This profile is used to represent both a patient authored care plan (PACP) and a practitioner authored portable medical order (PMO)."
+Description: "This profile sets the base pattern for representing a practitioner authored portable medical order (PMO)."
 
 * ^abstract = true  // this is an abstract profile
 
@@ -30,7 +30,7 @@ Profile: ADIPMOCPRServiceRequest
 Parent: ADIPMOServiceRequest
 Id: ADI-PMOCPRServiceRequest
 Title: "ADI PMO Cardiopulmonary Resuscitation ServiceRequest"
-Description: "This profile is used to represent a practitioner authored portable medical order for cardiopulmonary resuscitation."
+Description: "This profile represents a portable medical order established by a licensed practitioner regarding whether cardiopulmonary resuscitation is to be performed in the event of cardiopulmonary arrest."
 
 * ^experimental = false
 * category = $LOINC#100822-6 "Cardiopulmonary resuscitation orders"
@@ -47,7 +47,7 @@ Profile: ADIPMOInitialTreatmentServiceRequest
 Parent: ADIPMOServiceRequest
 Id: ADI-PMOInitialTreatmentServiceRequest
 Title: "ADI PMO Initial Treatment ServiceRequest"
-Description: "This profile is used to represent a practitioner authored portable medical order for initial treatment."
+Description: "This profile represents a portable medical order established by a licensed practitioner specifying the initial approach to treatment when the person requires medical intervention outside the circumstances addressed by a cardiopulmonary resuscitation order."
 
 * extension contains
     adi-trialperiod-extension named ADITrialPeriodExtension 0..1
@@ -64,7 +64,7 @@ Profile: ADIPMOAdditionalOrdersOrInstructionsServiceRequest
 Parent: ADIPMOServiceRequest
 Id: ADI-PMOAdditionalOrdersOrInstructionsServiceRequest
 Title: "ADI PMO Additional orders or instructions ServiceRequest"
-Description: "This profile is used to represent a practitioner authored portable medical order additional orders or instructions."
+Description: "This profile represents additional orders or instructions established by a licensed practitioner as part of a portable medical order."
 
 * extension contains
     adi-trialperiod-extension named ADITrialPeriodExtension 0..1
@@ -79,7 +79,7 @@ Profile: ADIPMOMedicallyAssistedNutritionServiceRequest
 Parent: ADIPMOServiceRequest
 Id: ADI-PMOMedicallyAssistedNutritionServiceRequest
 Title: "ADI PMO Medically Assisted Nutrition Service Request"
-Description: "This profile is used to represent a practitioner authored portable medical order for medically assisted nutrition."
+Description: "This profile represents a portable medical order established by a licensed practitioner regarding the provision of medically assisted nutrition."
 
 * extension contains
     adi-trialperiod-extension named ADITrialPeriodExtension 0..1
@@ -94,7 +94,7 @@ Profile: ADIPMOMedicallyAssistedHydrationServiceRequest
 Parent: ADIPMOServiceRequest
 Id: ADI-PMOMedicallyAssistedHydrationServiceRequest
 Title: "ADI PMO Medically Assisted Hydration Service Request"
-Description: "This profile is used to represent a practitioner authored portable medical order for medically assisted hydration."
+Description: "This profile represents a portable medical order established by a licensed practitioner regarding the provision of medically assisted hydration."
 
 * extension contains
     adi-trialperiod-extension named ADITrialPeriodExtension 0..1
