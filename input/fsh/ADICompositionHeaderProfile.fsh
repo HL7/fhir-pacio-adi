@@ -2,7 +2,7 @@ Profile: ADICompositionHeader
 Parent: $ClinicalDocumentComposition
 Id: ADI-Composition-Header
 Title: "ADI Composition Header"
-Description: "This abstract profile defines constraints that represent common administrative and demographic concepts for advance directives information used in US Realm clinical documents."
+Description: "This abstract profile defines common document header constraints for advance healthcare directive compositions, including versioning and document identification information, subject identification, authorship, attestation, and other document-level context."
 
 * ^abstract = true 
 * language 1..1 MS

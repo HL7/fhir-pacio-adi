@@ -2,7 +2,7 @@ Profile: ADIBundle
 Parent: Bundle
 Id: ADI-Bundle
 Title: "ADI Bundle"
-Description: "The ADI Bundle profile is used to represent a collection of resources that are related to advance directives information."
+Description: "This profile represents a collection of FHIR resources assembled to convey an advance healthcare directive document."
 
 * type = #document
 * identifier 1..1 MS

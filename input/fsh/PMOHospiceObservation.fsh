@@ -6,7 +6,7 @@ Profile: ADIPMOHospiceObservation
 Parent: Observation
 Id: ADI-PMOHospiceObservation
 Title: "ADI PMO Hospice Observation"
-Description: "This profile is used to represent a finding that the individual is under hospice care."
+Description: "This profile represents information about whether a person is receiving hospice care."
 * ^experimental = false
 
 * status = #final

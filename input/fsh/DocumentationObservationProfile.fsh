@@ -2,7 +2,7 @@ Profile: ADIDocumentationObservation
 Parent: $USCoreADIDocumentation
 Id: ADI-DocumentationObservation
 Title: "ADI Documentation Observation"
-Description: "This profile is used to indicate if additional advance directive documents, such as physician order for life sustaining treatment (MOLST or POLST) or Do Not Resuscitate Order (DNR) exist and a reference to the document."
+Description: "This profile represents information about the existence of advance healthcare directive documents or related advance care planning documentation, and supports references to available documents."
 
 * text 1..1 MS
 

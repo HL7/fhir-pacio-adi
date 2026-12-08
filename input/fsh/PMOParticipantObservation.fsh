@@ -2,7 +2,7 @@ Profile: ADIPMOParticipantObservation
 Parent: Observation
 Id: ADI-PMOParticipantObservation
 Title: "ADI PMO Participant Observation"
-Description: "This profile is used to represent the portable medical orders participant observation."
+Description: "This profile represents information about who participated in the discussion associated with establishing a portable medical order."
 
 
 // TODO will likely need a variance Request

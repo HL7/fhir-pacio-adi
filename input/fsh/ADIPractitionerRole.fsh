@@ -2,7 +2,7 @@ Profile: ADIPractitionerRole
 Parent: $USCorePractitionerRole
 Id: ADI-PractitionerRole
 Title: "ADI Practitioner Role"
-Description: "This profile represents a provider who is involved the patient in advance care planning services, including those in a supervisory role."
+Description: "This profile represents the role of a healthcare professional involved in a person's advance care planning, including a professional serving in a supervisory capacity."
 
 * code 1..1 MS
   * ^binding.extension.url = $additional-binding

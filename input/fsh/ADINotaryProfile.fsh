@@ -2,7 +2,7 @@ Profile: ADINotary
 Parent: $USCoreRelatedPerson
 Id: ADI-Notary
 Title: "ADI Notary"
-Description: "This profile represents a person participating as a notary for a person's advance directives."
+Description: "This profile represents a person who participates as a notary in the execution of an advance healthcare directive document."
 
 * active MS
 * text 1..1 // CONF:4445-33393

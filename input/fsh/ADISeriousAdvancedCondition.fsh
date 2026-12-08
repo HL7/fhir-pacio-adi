@@ -2,7 +2,7 @@ Profile: ADISeriousAdvancedCondition
 Parent: $USCoreSimpleObservation
 Id: ADI-SeriousAdvancedCondition
 Title: "ADI Serious Advanced Condition"
-Description: "This concept expresses the medical or serious advanced condition that makes the patient appropriate for a portable medical order (PMO)."
+Description: "This profile represents information about a serious or advanced health condition relevant to determining a person's appropriateness for a portable medical order. Note: This profile is derived from the US Core Simple Observation Profile."
 
 * ^extension[+].url = "http://hl7.org/fhir/StructureDefinition/structuredefinition-fmm"
 * ^extension[=].valueInteger = 0

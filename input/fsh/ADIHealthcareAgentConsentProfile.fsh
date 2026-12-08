@@ -2,9 +2,7 @@ Profile: ADIHealthcareAgentConsent
 Parent: Consent
 Id: ADI-HealthcareAgentConsent
 Title: "ADI Healthcare Agent Consent"
-Description: "This profile is used to represent a delegation of rights consent for healthcare related decision-making. The ADI Healthcare Agent Consent Permit profile enables the patient to delegate the typical powers of a durable medical power of attorney to one or more healthcare agents which may be in a prioritized order (primary, secondary, tertiary) or simply may be designated as healthcare agents to act as an authorized personal representative for the patient in circumstances where the patient is not able to communicate.
-The ADI Healthcare Agent Consent Deny Profile may be used in conjunction to constrain the powers granted through the permit. 
-The authorized personal representative appointed as healthcare agents are referenced from the Consent Resource via the actor.reference where the actor.code indicates the healthcare agent role"
+Description: "This abstract profile provides a common structure for representing a person's delegation of healthcare decision-making authority, including permissions granted to healthcare agents and restrictions on that authority."
 
 * ^abstract = true
 // * obeys HCA-authority-scope-provisionType // provisionType invariant no longer needed since we fix scope to only one LOINC code (81377-4)
@@ -65,7 +63,7 @@ Profile: ADIHealthcareAgentConsentPermit
 Parent: ADIHealthcareAgentConsent
 Id: ADI-HealthcareAgentConsentPermit
 Title: "ADI Healthcare Agent Consent Permit"
-Description: "This profile is used to represent permit consents for an advance directive participant such as a healthcare agent or advisor and power or limitation granted to such persons."
+Description: "This profile represents a person's authorization for one or more designated healthcare agents or other advance directive participants to exercise specified healthcare decision-making powers. It supports identifying the role and priority of an appointed healthcare agent and the scope of the authority granted or limited to such persons."
 
 * provision.type = #permit
 

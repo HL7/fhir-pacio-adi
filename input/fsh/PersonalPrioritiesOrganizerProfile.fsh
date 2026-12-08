@@ -2,7 +2,7 @@ Profile: ADIPersonalPrioritiesOrganizer
 Parent: List
 Id: ADI-PersonalPrioritiesOrganizer
 Title: "ADI Personal Priorities Organizer"
-Description: "Personal Priorities Organizer is used to represent a set of personal goals, preferences or care experiences in a preferred ranked order."
+Description: "This profile represents an ordered collection of a person's goals, preferences, or desired care experiences to communicate their relative priority."
 
 * text 1..1 MS
 * status MS // should there be a specific status code?

@@ -2,7 +2,7 @@ Profile: ADIWitness
 Parent: $USCoreRelatedPerson
 Id: ADI-Witness
 Title: "ADI Witness"
-Description: "This profile represents a person participating as a witness for a person's advance directives."
+Description: "This profile represents a person who participates as a witness in the execution of an advance healthcare directive document."
 
 * active MS
 * text 1..1 // CONF:4445-33393
