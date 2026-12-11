@@ -1,6 +1,6 @@
 /*  The following examples are intended to illustrate the use of ADI Healthcare Agent Coded Powers.
     There are 5 use cases that will reference the link to the example.
-    * 1A. LW form with no Healthcare Agent Section in the ADI Composition.
+    * 1A. Living will form that does not name a healthcare agent.
     * 1B. No explicit healthcare agent was appointed. Use Data Absent Reason in ADI Composition healthcare agent. // mlt20261206: 1B no longer applies since we removed the HealthcareAgent entry from the section.
     *  2. Consent has Basic Permits - Consent.provision.action only contains "healthcare decision-making"
     *  3. Permit healthcare decision-making and also explicitly include sharing Physical and Mental Health Information.
@@ -10,12 +10,12 @@
  */
 
 /***************************************************************************** 
-   Consent Example 1A: LW form with no Healthcare Agent Section in the ADI Composition.
+   Consent Example 1A: Living will form that does not name a healthcare agent.
  *****************************************************************************/
 
 Instance: ConsentExample1A-NoHealthcareAgentAssigned
 InstanceOf: ADIPACPComposition
-Description: "Consent Example 1A - LW form with no Healthcare Agent Section in the ADI Composition. Note: the emptyReason is represented in the XML or JSON."
+Description: "Consent Example 1A - Living will form that does not name a healthcare agent. The Healthcare Agent section records an empty reason."
 
 * language = #en-US
 
@@ -36,7 +36,7 @@ Description: "Consent Example 1A - LW form with no Healthcare Agent Section in t
 * author = Reference(Example-Smith-Johnson-Patient1)
 * attester[personal_attester].mode = #personal
 * attester[personal_attester].party = Reference(Example-Smith-Johnson-Patient1)
-* title = "ConsentExample1A - LW form with no Healthcare Agent Section in the ADI Composition."
+* title = "Consent Example 1A - Living will with no healthcare agent named"
 
 * custodian = Reference(Example-Smith-Johnson-OrganizationCustodian1)
 
@@ -45,13 +45,13 @@ Description: "Consent Example 1A - LW form with no Healthcare Agent Section in t
 * section[advance_directive_source_form].text.status = #additional
 * section[advance_directive_source_form].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\">
 <p>I understand the purpose and effect of this Advance Directive, I agree with everything that is written in this form, and I have made this advance directive knowingly, willingly and after careful deliberation.</p>
+<p>Source form jurisdiction: Michigan.</p>
 </div>"
-* section[advance_directive_source_form].extension[ADISourceFormJurisdiction].valueCodeableConcept = $USPSCodes#MI "Michigan"
 * section[advance_directive_source_form].entry[0] = Reference(Binary/Example-Stub-SourceForm-Smith-Johnson-Binary)
 
 * section[healthcare_agent].title = "Healthcare Agent Consents"
 * section[healthcare_agent].text.status = #additional
-* section[healthcare_agent].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"></div>"
+* section[healthcare_agent].text.div = "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p>No healthcare agent is named in the source living will.</p></div>"
 * section[healthcare_agent].emptyReason = $HL7ListEmptyReason#unavailable
 
 * section[witness_and_notary].title = "Witnesses and Notary"

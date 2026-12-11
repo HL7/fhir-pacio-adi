@@ -1,5 +1,5 @@
 Profile: ADIOrganDonationObservation
-Parent: Observation
+Parent: $USCoreSimpleObservation
 Id: ADI-OrganDonationObservation
 Title: "ADI Organ Donation Observation"
 Description: "This profile represents a person's preferences regarding organ donation after death."  // mlt_20260921: added the note to fix FHIR-51596.

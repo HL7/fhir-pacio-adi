@@ -1,5 +1,5 @@
 Profile: ADIPersonalInterventionPreference
-Parent: Observation
+Parent: $USCoreSimpleObservation
 Id: ADI-PersonalInterventionPreference
 Title: "ADI Person Authored Personal Intervention Preference"
 Description: "This profile is used to represent a personal preference for a type of medical intervention (treatment) request under certain conditions."

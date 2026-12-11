@@ -24,6 +24,7 @@ Alias: $USCoreConditionProblemsHealthConcernsProfile = http://hl7.org/fhir/us/co
 Alias: $USCoreCategory = http://hl7.org/fhir/us/core/CodeSystem/us-core-category
 Alias: $USCoreObservationADIDocumentation = http://hl7.org/fhir/us/core/StructureDefinition/us-core-observation-adi-documentation
 Alias: $USCoreSimpleObservation = http://hl7.org/fhir/us/core/StructureDefinition/us-core-simple-observation
+Alias: $USCoreSimpleObservationCategory = http://hl7.org/fhir/us/core/ValueSet/us-core-simple-observation-category
 
 Alias: $USRealmHeader = http://hl7.org/fhir/us/ccda/StructureDefinition/US-Realm-Header
 

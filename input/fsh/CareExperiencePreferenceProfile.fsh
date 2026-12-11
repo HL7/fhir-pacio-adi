@@ -1,5 +1,5 @@
 Profile: ADIPersonAuthoredCareExperiencePreference
-Parent: Observation
+Parent: $USCoreSimpleObservation
 Id: ADI-PersonAuthoredCareExperiencePreference
 Title: "ADI Person-Authored Care Experience Preference"
 Description: "Person-Authored Care Experience Preference is a clinical statement that presents the author's personal thoughts about something a person feels is relevant to their care experience and may be pertinent when planning their care."

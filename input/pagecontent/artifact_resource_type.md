@@ -5,10 +5,10 @@
 * [ADI Bundle](StructureDefinition-ADI-Bundle.html)
 
 ### CapabilityStatement
-* [ADI CapabilityStatement](CapabilityStatement-adi.html)
+* [ADI CapabilityStatement (Server)](CapabilityStatement-adi.html)
 
 ### Care Plan
-* [ADI Person-Authored Preference Care Plan](StructureDefinition-ADI-PreferenceCarePlan.html)
+* [ADI Person-Authored Preference Care Plan](StructureDefinition-ADI-PersonAuthoredPreferenceCarePlan.html)
 
 ### Composition
 * [ADI Composition Header](StructureDefinition-ADI-Composition-Header.html)

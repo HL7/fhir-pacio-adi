@@ -83,9 +83,9 @@
 <artifact id="CarePlan/Example-Smith-Johnson-PreferenceCarePlan1" key="CarePlan-Example-Smith-Johnson-PreferenceCarePlan1" name="Care Plan for Unconscious, vegetative state, coma for Smith-Johnson"/>
 <artifact id="ValueSet/ADIPractitionerRoleVS" key="ValueSet-ADIPractitionerRoleVS" name="Care Team Member Function Extension"/>
 <artifact id="StructureDefinition/adi-clause-extension" key="StructureDefinition-padi-clause-extension" name="Clause"/>
+<artifact id="Composition/ConsentExample1A-NoHealthcareAgentAssigned" key="Composition-ConsentExample1A-NoHealthcareAgentAssigned" name="Consent Example 1A - Living will with no healthcare agent named"/>
 <artifact deprecated="true" id="ValueSet/ADIConsentTypeVS" key="ValueSet-PADIConsentTypeVS" name="Consent Type"/>
 <artifact id="SearchParameter/Consent-id" key="SearchParameter-Consent-id" name="Consent-id"/>
-<artifact id="Composition/ConsentExample1A-NoHealthcareAgentAssigned" key="Composition-ConsentExample1A-NoHealthcareAgentAssigned" name="ConsentExample1A - LW form with no Healthcare Agent Section in the ADI Composition."/>
 <artifact id="Consent/ConsentExample2-Smith-Johnson-BasePermits" key="Consent-ConsentExample2-Smith-Johnson-BasePermits" name="ConsentExample2-Smith-Johnson-BasePermits"/>
 <artifact id="Consent/ConsentExample3-Smith-Johnson-ExtendedPermits" key="Consent-ConsentExample3-Smith-Johnson-ExtendedPermits" name="ConsentExample3-Smith-Johnson-ExtendedPermits"/>
 <artifact id="Consent/ConsentExample4-Smith-Johnson-PermitAndDeny" key="Consent-ConsentExample4-Smith-Johnson-PermitAndDeny" name="ConsentExample4-Smith-Johnson-PermitAndDeny"/>

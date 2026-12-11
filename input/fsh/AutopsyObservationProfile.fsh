@@ -1,5 +1,5 @@
 Profile: ADIAutopsyObservation
-Parent: Observation
+Parent: $USCoreSimpleObservation
 Id: ADI-AutopsyObservation
 Title: "ADI Autopsy Observation"
 Description: "This profile represents a person's preferences regarding an autopsy after death."  // mlt_20260921: added the note to fix FHIR-51596.

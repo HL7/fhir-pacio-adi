@@ -956,7 +956,6 @@ Usage: #example
 <p><i>Please call Jim Houston, my lawyer, for arrangements I have already made.</i></p>
 </div>"
 
-* category[type] = ADIPreferenceCategoryCS#intervention-preference "Intervention preference"
 * code = $LOINC#81356-8 "Death arrangements Narrative - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "If I were to pass away"
 * valueString = "Please call Jim Houston, my lawyer, for arrangements I have already made."
@@ -977,6 +976,7 @@ Usage: #example
 <p><i>I consent to donate all organs and tissues.</i></p>
 </div>"
 * status = #final
+* category = $USCoreCategory#survey
 * subject = Reference(Example-Smith-Johnson-Patient1)
 * valueString = "Consent to Donate: I consent to donate all organs and tissues."
 * performer = Reference(Example-Smith-Johnson-Patient1)
@@ -996,6 +996,7 @@ Usage: #example
 <p><i>I want an autopsy only if there are questions about my death.</i></p>
 </div>"
 * status = #final
+* category = $USCoreCategory#survey
 // * code = $LOINC#75782-3 "Thoughts regarding autopsy Narrative - Reported" 
 * subject = Reference(Example-Smith-Johnson-Patient1)
 * valueString = "Autopsy: I want an autopsy: only if there are questions about my death."
