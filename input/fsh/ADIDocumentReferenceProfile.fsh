@@ -8,37 +8,11 @@ to register an advance healthcare directive document on a FHIR server."
 * identifier MS
 * identifier ^short = "Contains a specialized identifier for the setId used to identify a specific logical document."
 * status MS
+* status.extension contains
+    adi-document-revoke-status named DocumentRevokeStatus 0..1 MS 
 * type 1..1 MS
 * type from $VSACADIDocumentTypesGrouper (extensible) // fix for FHIR-55633 tying .category and .type to VSAC value sets and replacing the slice fix from FHIR-36962.
 
-
-// ****** fix for FHIR-36962 - addition of slicing discriminator ***** - replaced by VSAC value set from FHIR-55633
-// // Slice the type.coding element using pattern-based discrimination
-// * type.coding ^slicing.discriminator.type = #pattern
-// * type.coding ^slicing.discriminator.path = "$this"
-// * type.coding ^slicing.rules = #open
-// * type.coding ^slicing.description = "Slicing based on document type codes to support C-CDA and FHIR PACP formats"
-
-// // Slice for CDA documents
-// * type.coding contains cdaDocument 0..1 MS
-// * type.coding[cdaDocument] ^short = "CDA Document Type Coding"
-// * type.coding[cdaDocument] ^definition = "Identifies this as a CDA document with structured body format"
-// * type.coding[cdaDocument] ^patternCoding.system = "http://terminology.hl7.org/CodeSystem/v3-HL7DocumentFormatCodes"
-// * type.coding[cdaDocument] ^patternCoding.code = #urn:hl7-org:sdwg:pacp-structuredBody:1.3
-// * type.coding[cdaDocument].system 1..1
-// * type.coding[cdaDocument].code 1..1
-// * type.coding[cdaDocument].display = "PACP Structured Body CDA Document"
-
-// // Slice for FHIR ADI Bundle
-// * type.coding contains fhirADIBundle 0..1 MS
-// * type.coding[fhirADIBundle] ^short = "FHIR PACP Bundle Type Coding"
-// * type.coding[fhirADIBundle] ^definition = "Identifies this as a FHIR PACP Bundle document"
-// * type.coding[fhirADIBundle] ^patternCoding.system = "urn:ietf:rfc:3986"
-// // Note: Replace the URL below with the actual Canonical URL of your PACP Bundle profile
-// * type.coding[fhirADIBundle] ^patternCoding.code = #http://hl7.org/fhir/us/pacio-adi/StructureDefinition/ADI-Bundle
-// * type.coding[fhirADIBundle].system 1..1
-// * type.coding[fhirADIBundle].code 1..1
-// * type.coding[fhirADIBundle].display = "pacp-structuredBody:1.3"
 
 * contained ^short = "Used to communicate the DocumentReference for a superseded document referenced in DocumentReference.relatesTo.target."
 
@@ -59,8 +33,6 @@ to register an advance healthcare directive document on a FHIR server."
 // * format ^short = "Format/content rules for the document"
 // * format ^definition = "An identifier of the document encoding, structure, and template that the document conforms to beyond the base format indicated in the mimeType."
 
-
-// ****** end of fix for FHIR-36962  *****
 
 * date 1..1 MS
 * category 1..* MS
@@ -89,7 +61,6 @@ to register an advance healthcare directive document on a FHIR server."
 * docStatus from http://hl7.org/fhir/us/pacio-adi/ValueSet/ADICompositionStatusVS (required)
 
 * extension contains
-    adi-document-revoke-status named DocumentRevokeStatus 0..1 MS and
     adi-docVersionNumber-extension named DocumentReferenceVersionNumber 0..1 MS
 // These are from the mapping document and are likely not the intended final short descriptions
 RuleSet: ADIDocumentReferenceShortDescriptions
