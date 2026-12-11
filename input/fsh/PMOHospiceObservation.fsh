@@ -3,7 +3,7 @@
 // PMO as Observation
 
 Profile: ADIPMOHospiceObservation
-Parent: Observation
+Parent: $USCoreSimpleObservation
 Id: ADI-PMOHospiceObservation
 Title: "ADI PMO Hospice Observation"
 Description: "This profile is used to represent a finding that the individual is under hospice care."
@@ -16,6 +16,7 @@ Description: "This profile is used to represent a finding that the individual is
 // TODO may need to get a variance request from us core Observation. In different version and also do any of the categories fit?
 // http://hl7.org/fhir/us/core/STU5.0.1/ValueSet-us-core-servicerequest-category.html
 
+* category[us-core] ..1
 * category 1..1 MS
 * category = $HL7ObservationCategory#survey
 * code 1..1 MS

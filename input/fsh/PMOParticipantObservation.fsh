@@ -1,5 +1,5 @@
 Profile: ADIPMOParticipantObservation
-Parent: Observation
+Parent: $USCoreSimpleObservation
 Id: ADI-PMOParticipantObservation
 Title: "ADI PMO Participant Observation"
 Description: "This profile is used to represent the portable medical orders participant observation."
@@ -8,7 +8,7 @@ Description: "This profile is used to represent the portable medical orders part
 // TODO will likely need a variance Request
 //* text 1..1 MS
 * status = #final
-
+* category = $USCoreCategory#PMO
 
 * code 1..1 MS
 * code = $LOINC#100827-5

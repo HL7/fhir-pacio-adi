@@ -1,5 +1,5 @@
 Profile: ADIUponDeathPreference
-Parent: Observation
+Parent: $USCoreSimpleObservation
 Id: ADI-UponDeathPreferences
 Title: "ADI Upon Death Preferences"
 Description: "This profile is used to represent the author's thoughts about preferences upon death."

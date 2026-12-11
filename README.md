@@ -10,7 +10,11 @@ GitHub will automatically trigger a new build whenever a change is commited.
 
 ### Build locally
 
-Download `publisher.jar` from the [HL7 IG Publisher releases](https://github.com/HL7/fhir-ig-publisher/releases) into `input-cache/`, which Git ignores. Install Java, SUSHI, and Jekyll as described in the [FHIR IG authoring guidance](https://build.fhir.org/ig/FHIR/ig-guidance/using-templates.html).
+Download `publisher.jar` from the [HL7 IG Publisher releases](https://github.com/HL7/fhir-ig-publisher/releases) into `input-cache/`, which Git ignores. Use Publisher 3.0.11 or later with `hl7.fhir.template#current`.
+
+If the home page shows only the build banner, check the Publisher version. Version 3.0.9 writes the language list in an inline script. The current template expects it in the `data-langs` attribute, so the redirect fails. Update the Publisher and rebuild.
+
+Install Java, SUSHI, and Jekyll as described in the [FHIR IG authoring guidance](https://build.fhir.org/ig/FHIR/ig-guidance/using-templates.html).
 
 Run this command from the repository root.
 

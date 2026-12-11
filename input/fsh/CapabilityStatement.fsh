@@ -1,5 +1,6 @@
 Instance: adi
 InstanceOf: CapabilityStatement
+Description: "A TOC FHIR server's system’s supported resources, interactions, operations, and interoperability capabilities. Note: The TOC client CapabilityStatement will be included in a future release."
 Usage: #definition
 * status = #active
 * title = "ADI CapabilityStatement"

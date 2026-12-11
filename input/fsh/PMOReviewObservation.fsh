@@ -1,5 +1,5 @@
 Profile: ADIPMOReviewObservation
-Parent: Observation
+Parent: $USCoreSimpleObservation
 Id: ADI-PMOReviewObservation
 Title: "ADI PMO Review Observation"
 Description: "This profile is used to represent the review status of the portable medical order."
@@ -8,7 +8,7 @@ Description: "This profile is used to represent the review status of the portabl
 // TODO will likely need a variance Request
 //* text 1..1 MS
 * status = #final
-
+* category = $USCoreCategory#PMO
 
 * code 1..1 MS
 * code = $LOINC#100826-7 // "Portable medical order AndOr advance directive review"
