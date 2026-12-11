@@ -26,7 +26,8 @@ and Document Metadata.
 | Element | Description |
 |---------|-------------|
 | DocumentReference.meta | The meta data fields of the DocumentReference contain information like id, lastUpdated, and versionId which describe the DocumentReference Resource itself. |
-| DocumentReference.status | Tells the status of the index information in the document registration system itself. |
+| DocumentReference.status | Indicates the status of the index information in the document registration system itself. |
+| DocumentReference.status.extension.DocumentRevokeStatus | Indicates whether the Advance Healthcare Directive document has been revoked. |
 | DocumentReference.relatesTo | A linking pointer that allows one index card to point to a different index card to manage information within the indexing system through relationships such as replaces and signs.<br/><br/>In document exchange, the relatesTo.target may utilize a contained DocumentReference which specifies the MasterIdentifier of the related document to enable a recipient system to utilize the relationship information. |
 | DocumentReference.date | When this DocumentReference was created. |
 {: .grid}
