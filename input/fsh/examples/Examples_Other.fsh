@@ -239,7 +239,7 @@ InstanceOf: $USCoreDocumentReference
 Usage: #Example
 Description: "Betsy Smith-Johnson Example Clinical Note declining Advance Care Planning (ACP) services."
 * status = #current
-* category = $LOINC#11506-3 "Progress note"
+* category[uscore] = $LOINC#11506-3 "Progress note"
 * type = $LOINC#100532-1 "Social worker Outpatient Progress note"
 * type.text = "Social worker Progress Note"
 * subject = Reference(Patient/Example-Smith-Johnson-Patient1)
