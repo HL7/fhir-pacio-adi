@@ -8,7 +8,7 @@ Description: "This profile is used to represent the review status of the portabl
 // TODO will likely need a variance Request
 //* text 1..1 MS
 * status = #final
-* category = $USCoreCategory#PMO
+* category = $USCoreCategory#observation-adi-documentation
 
 * code 1..1 MS
 * code = $LOINC#100826-7 // "Portable medical order AndOr advance directive review"
