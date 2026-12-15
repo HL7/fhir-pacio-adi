@@ -42,7 +42,7 @@ Description: "The Preference Care Plan is a means for an individual to express t
 
 * extension contains
     adi-goal-order-by-descending-priority-extension named GoalOrderByDescendingPriority 0..1 and
-    adi-condition-code-extension named ADIConditionCodeExtension 0..*
+    adi-condition-code-extension named ADIPreConditionCodeExtension 0..*
 
 Invariant: goal-or-supportingInfo-required
 Description: "Either goal or supportingInfo must exist, ie. goal and supportingInfo cannot both be blank, ie. if goal does not exist then supportingInfo must exist."

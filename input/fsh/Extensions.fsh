@@ -62,10 +62,11 @@ Context: Composition
 Extension: EnclosedPreconditionExtension
 Id: adi-enclosedPrecondition-extension
 Title: "Enclosed Precondition"
-Description: "The Enclosed Precondition Extension allows for a precondition to be applied to an advance directive observation or goal.  When applied to Goal instance, the stated goal only applies if the precondition is met.  For example, the precondition 'If I am so sick or seriously injured that I cannot express my own medical treatment preferences' could be applied to the patient's goal of 'Avoiding prolonged dependence on machines'.  When applied to an Observation instance, it is important to note that the precondition applies only to the preference expressed within the observation, not to the observation itself, since the act of recording the preference as an observation has already been done.  For example, the precondition 'If I am nearing end of life' could be applied to the preference 'Please attempt to notify someone from my religion at the following number...' recorded within an observation."
-Context: Observation, Goal.description
-* value[x] only CodeableConcept
-* valueCodeableConcept 1..1 MS	
+Description: "The Enclosed Precondition Extension allows for a precondition to be applied to an advance directive observation, goal, or service request.  When applied to Goal instance, the stated goal only applies if the precondition is met.  For example, the precondition 'If I am so sick or seriously injured that I cannot express my own medical treatment preferences' could be applied to the patient's goal of 'Avoiding prolonged dependence on machines'.  When applied to an Observation instance, it is important to note that the precondition applies only to the preference expressed within the observation, not to the observation itself, since the act of recording the preference as an observation has already been done.  For example, the precondition 'If I am nearing end of life' could be applied to the preference 'Please attempt to notify someone from my religion at the following number...' recorded within an observation."
+Context: Observation, Goal.description, ServiceRequest
+* value[x] only CodeableConcept or string
+* valueCodeableConcept 0..1 MS	
+* valueString 0..1 MS
 
 
 Extension: NotaryInformationExtension
@@ -173,14 +174,15 @@ Context: CarePlan
 * valueCodeableConcept 1..1 MS
 * valueCodeableConcept from $HL7YesNoVS (extensible)
 
-Extension: ADIConditionCodeExtension
+Extension: ADIPreConditionCodeExtension
 Id: adi-condition-code-extension
-Title: "ADI Care Plan Condition Codes"
+Title: "ADI CarePlan Pre-Condition"
 Description: "Indicates hypothetical conditions that indicate when a CarePlan should be considered and not be confused with conditions a patient has, has had, is suspected of having or is at any sort of risk of having."
-Context: CarePlan
-* value[x] only CodeableConcept
-* valueCodeableConcept 1..1 MS
+Context: CarePlan, ServiceRequest
+* value[x] only CodeableConcept or string
+* valueCodeableConcept 0..1 MS
 * valueCodeableConcept from $USCoreConditionCode (extensible)
+* valueString 0..1 MS
 
 // *** NOTE: mlt_20260308: Commented out. No longer needed since AttesterRole was removed per ADI SME discussion on 3/6/26.
 // Invariant:  notary-information-requires-notary-role

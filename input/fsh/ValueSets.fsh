@@ -100,7 +100,7 @@ Description: "LOINC POLST CPR Answer List (LL6263-9)"
 
 * ^experimental = false
 * include $LOINC#LA33470-8  "Yes CPR"
-* include $LOINC#LA33471-6  "No CPR: Do Not Attempt Resuscitation"
+* include $LOINC#LA33471-6  "No CPR: Do Not Attempt Resuscitation."
 * insert LOINCCopyrightNotice
 
 
