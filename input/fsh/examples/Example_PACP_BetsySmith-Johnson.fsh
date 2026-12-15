@@ -601,8 +601,6 @@ Usage: #example
 <p>Here are some thoughts that I would like for my medical care team and my healthcare agent(s) to know about the role that religion, faith or spirituality play in my life:</p>
 <p><i>I am Catholic, please call Father Mark at Saint Catherine's on Main Street.</i></p>
 </div>"
-* category[type] = ADIPreferenceCategoryCS#care-experience-preference "Care experience preference"
-* code = $LOINC#75775-7 "Decision to inform doctors and nurses about the role religion, faith, culture, or spirituality play in my life Narrative - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "Here are some thoughts that I would like for my medical care team and my healthcare agent(s) to know about the role that religion, faith or spirituality play in my life"
 * valueString = "I am Catholic, please call Father Mark at Saint Catherine's on Main Street."
 * subject = Reference(Example-Smith-Johnson-Patient1)
@@ -621,8 +619,6 @@ Usage: #example
 <p>Here are some examples of the things that I would like to have near me, music that I’d like to hear, and other details of my care that would help to keep me happy and relaxed:</p>
 <p><i>I love the smell of lavender and the feeling of sunshine on my face.</i></p>
 </div>"
-* category[type] = ADIPreferenceCategoryCS#care-experience-preference "Care experience preference"
-* code = $LOINC#81360-0 "My likes and joys Narrative - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "Here are some examples of the things that I would like to have near me, music that I’d like to hear, and other details of my care that would help to keep me happy and relaxed"
 * valueString = "I love the smell of lavender and the feeling of sunshine on my face."
 * subject = Reference(Example-Smith-Johnson-Patient1)
@@ -641,8 +637,6 @@ Usage: #example
 <p>Here is a list of things that I would like to avoid if at all possible, people that I don’t wish to see, and concerns I have about particular family members, pets, and so on:</p>
 <p><i>I do not like my feet to be cold.</i></p>
 </div>"
-* category[type] = ADIPreferenceCategoryCS#care-experience-preference "Care experience preference"
-* code = $LOINC#81362-6 "My dislikes and fears Narrative - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "Here is a list of things that I would like to avoid if at all possible, people that I don’t wish to see, and concerns I have about particular family members, pets, and so on"
 * valueString = "I do not like my feet to be cold."
 * subject = Reference(Example-Smith-Johnson-Patient1)
@@ -661,8 +655,6 @@ Usage: #example
 <p>If I become incapacitated and cannot express myself, here is what I would like to tell my healthcare agent, family and friends about how I would like for them to care for me:</p>
 <p><i>I want photos of my family where I can see them.</i></p>
 </div>"
-* category[type] = ADIPreferenceCategoryCS#care-experience-preference "Care experience preference"
-* code = $LOINC#81380-8 "Goals, preferences, and priorities for care experience Narrative - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "How to care for me: If I become incapacitated and cannot express myself, here is what I would like to tell my healthcare agent, family and friends about how I would like for them to care for me"
 * valueString = "I want photos of my family where I can see them."
 * subject = Reference(Example-Smith-Johnson-Patient1)
@@ -681,8 +673,6 @@ Usage: #example
 <p>If I appear to be approaching the end of my life, here are some things that I would like for my caregivers to know about my faith and my religion.</p>
 <p><i>Please call Father Mark if my condition warrants the services of a priest.</i></p>
 </div>"
-* category[type] = ADIPreferenceCategoryCS#care-experience-preference "Care experience preference"
-* code = $LOINC#81364-2 "Religious or cultural beliefs Narrative - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "If I appear to be approaching the end of my life, here are some things that I would like for my caregivers to know about my faith and my religion."
 * valueString = "Please call Father Mark if my condition warrants the services of a priest."
 * subject = Reference(Example-Smith-Johnson-Patient1)
@@ -702,8 +692,6 @@ Usage: #example
 <p>If I have included one</p>
 <p><i>Catholic</i></p>
 </div>"
-* category[type] = ADIPreferenceCategoryCS#care-experience-preference "Care experience preference"
-* code = $LOINC#81365-9 "Religious or cultural affiliation contact to notify - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "Please attempt to notify someone from my religion at the following phone number If I have included one"
 * valueString = "Catholic"
 * subject = Reference(Example-Smith-Johnson-Patient1)
@@ -723,8 +711,6 @@ Usage: #example
 <p>If it appears that I am approaching the end of my life, and I cannot communicate with persons around me, I would want my doctors and nurses, my family, and my friends to know about some unfinished business that I need to address:</p>
 <p><i>I want my sister and I to talk again, and miss her.  I wish we hadn't disagreed all those years ago and regret the time it has cost us.  I'd like to see her face if I were very ill and needed the comfort of family at my side.</i></p>
 </div>"
-* category[type] = ADIPreferenceCategoryCS#care-experience-preference "Care experience preference"
-* code = $LOINC#81366-7 "Unfinished business Narrative - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "If it appears that I am approaching the end of my life, and I cannot communicate with persons around me, I would want my doctors and nurses, my family, and my friends to know about some unfinished business that I need to address"
 * valueString = "I want my sister and I to talk again, and miss her.  I wish we hadn't disagreed all those years ago and regret the time it has cost us.  I'd like to see her face if I were very ill and needed the comfort of family at my side."
 * subject = Reference(Example-Smith-Johnson-Patient1)
@@ -744,8 +730,6 @@ Usage: #example
 <p>These are some of my fondest memories from life that have always brought a smile to my face or made me laugh:</p>
 <p><i>My dogs make me laugh when they play together, and my grandchildren make me laugh when they put on plays for me.  They bring me great joy.</i></p>
 </div>"
-* category[type] = ADIPreferenceCategoryCS#care-experience-preference "Care experience preference"
-* code = $LOINC#81361-8 "Things that make me laugh Narrative - Reported"
 * extension[adi-enclosedPrecondition-extension].valueCodeableConcept.text = "These are some of my fondest memories from life that have always brought a smile to my face or made me laugh"
 * valueString = "My dogs make me laugh when they play together, and my grandchildren make me laugh when they put on plays for me.  They bring me great joy."
 * subject = Reference(Example-Smith-Johnson-Patient1)

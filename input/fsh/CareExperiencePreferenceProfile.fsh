@@ -1,5 +1,5 @@
 Profile: ADIPersonAuthoredCareExperiencePreference
-Parent: $USCoreSimpleObservation
+Parent: $USCoreCareExperiencePreference
 Id: ADI-PersonAuthoredCareExperiencePreference
 Title: "ADI Person-Authored Care Experience Preference"
 Description: "Person-Authored Care Experience Preference is a clinical statement that presents the author's personal thoughts about something a person feels is relevant to their care experience and may be pertinent when planning their care."
@@ -18,9 +18,10 @@ Description: "Person-Authored Care Experience Preference is a clinical statement
     
 * category[type] = ADIPreferenceCategoryCS#care-experience-preference
 
-* code 1..1 MS
-* code from $VSACADIPersonAuthoredCareExperiencePreferences (extensible)
-* code.text MS
+// **** mlt20261215: Removed code since $USCoreCareExperiencePreference hard-codes Observation.code to LOINC 95541-9 "Care Experience Preference"
+// * code 1..1 MS
+// * code from $VSACADIPersonAuthoredCareExperiencePreferences (extensible)
+// * code.text MS
 
 * text 1..1 MS
 
