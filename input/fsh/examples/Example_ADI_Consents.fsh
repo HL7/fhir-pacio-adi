@@ -152,7 +152,7 @@ Description: "Consent Example 3 - Permits healthcare decision-making and also ex
 * provision.actor[=].reference = Reference(RelatedPerson/Example-Smith-Johnson-HealthcareAgent1)
 
 * provision.action[+] = $SNOMEDCT#405083000 
-* provision.action[+] = $LOINC#81344-4 "Healthcare agent authority to inspect and disclose mental and physical health information [Reported]"
+* provision.action[+] = $LOINC#81344-4 "Healthcare agent authority to inspect and disclose mental and physical health information Narrative - Reported"
 
 * provision.purpose = http://terminology.hl7.org/CodeSystem/v3-ActReason#PWATRNY
 
@@ -185,11 +185,11 @@ Usage: #example
 * provision.actor[=].reference = Reference(RelatedPerson/Example-Smith-Johnson-HealthcareAgent1)
 
 * provision.action[+] = $SNOMEDCT#405083000 
-* provision.action[+] = $LOINC#81344-4 "Healthcare agent authority to inspect and disclose mental and physical health information [Reported]"
+* provision.action[+] = $LOINC#81344-4 "Healthcare agent authority to inspect and disclose mental and physical health information Narrative - Reported"
 
 * provision.purpose = http://terminology.hl7.org/CodeSystem/v3-ActReason#PWATRNY
 
 * provision.provision[0].type = #deny
-* provision.provision[0].action[+] = $LOINC#81347-7 "Consent for healthcare agent to deviate from stated goals, preferences and priorities [Reported]"
+* provision.provision[0].action[+] = $LOINC#81347-7 "Consent for healthcare agent to deviate from stated goals, preferences and priorities Narrative - Reported"
 
 /*************************** End of Example 4 *****************************/

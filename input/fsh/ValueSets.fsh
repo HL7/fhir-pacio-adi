@@ -45,9 +45,9 @@ Title: "Healthcare Agent Decisions"
 Description: "Codes indicating decisions a healthcare agent may or may not make on behalf of an individual."
 * ^experimental = false
 * codes from system ADIHCADecisionsCS
-* include $LOINC#81347-7 "Consent for healthcare agent to deviate from stated goals, preferences and priorities [Reported]"
-* include $LOINC#81344-4 "Healthcare agent authority to inspect and disclose mental and physical health information [Reported]"
-* include $LOINC#81345-1 "Healthcare agent authority to inspect and disclose specially protected health information [Reported]"
+* include $LOINC#81347-7 "Consent for healthcare agent to deviate from stated goals, preferences and priorities Narrative - Reported"
+* include $LOINC#81344-4 "Healthcare agent authority to inspect and disclose mental and physical health information Narrative - Reported"
+* include $LOINC#81345-1 "Healthcare agent authority to inspect and disclose specially protected health information Narrative - Reported"
 * insert LOINCCopyrightNotice
 
 
