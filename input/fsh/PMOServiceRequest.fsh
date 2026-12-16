@@ -26,7 +26,7 @@ Description: "This profile sets the base pattern for representing a practitioner
 
 * asNeeded[x] 0..1 MS
 * asNeeded[x] only CodeableConcept
-* asNeeded[x] ^definition = "Identifies the pre-condition that should hold prior to performing or not performing the indicated procedure. For example 'no heart beat and not breathing', etc."
+* asNeeded[x] ^definition = "A coded concept identifying the pre-condition that should be present for the patient for whom the treatment intervention pertains prior to performing or not performing the referenced procedure. For example 'no heart beat and not breathing', etc."
 * asNeeded[x] ^comment = "If a single coded concept is not available to express the precondition, represent the precondition as narrative in the asNeededCodableConcept.text element."
 
 Profile: ADIPMOCPRServiceRequest
