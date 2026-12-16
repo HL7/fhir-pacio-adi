@@ -24,7 +24,10 @@ Description: "This profile is used to represent both a patient authored care pla
 * requester only Reference($USCorePractitioner or $USCorePractitionerRole)
 * reasonReference only Reference(ADIDocumentReference)  // fix for https://jira.hl7.org/browse/FHIR-52545
 
-
+* asNeeded[x] 0..1 MS
+* asNeeded[x] only CodeableConcept
+* asNeeded[x] ^definition = "Identifies the pre-condition that should hold prior to performing or not performing the indicated procedure. For example 'no heart beat and not breathing', etc."
+* asNeeded[x] ^comment = "If a single coded concept is not available to express the precondition, represent the precondition as narrative in the asNeededCodableConcept.text element."
 
 Profile: ADIPMOCPRServiceRequest
 Parent: ADIPMOServiceRequest
