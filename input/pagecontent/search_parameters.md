@@ -290,3 +290,9 @@
 	Search parameter requirements for Patient under this IG match those for <a href="https://hl7.org/fhir/us/core/STU4/StructureDefinition-us-core-patient.html#mandatory-search-parameters">US Core Patient search requirements</a>
 </p>
 <p>&nbsp;</p>
+
+### Terminology Expansion Parameters
+
+This implementation guide uses the following terminology expansion parameters when generating terminology content:
+
+{% include expansion-params.xhtml %}
