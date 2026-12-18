@@ -233,13 +233,14 @@ Usage: #example
 * extension[adi-documentation-absent-reason].valueCodeableConcept = $HL7AdataAbsentReason#asked-declined "Asked But Declined"
 
 // ------------------------------
-
+    
 Instance: Example-Smith-Johnson-DocRef-ACP-Decline-Service
-InstanceOf: $USCoreDocumentReference
+InstanceOf: ADI-DocumentReference
 Usage: #Example
 Description: "Betsy Smith-Johnson Example Clinical Note declining Advance Care Planning (ACP) services."
 * status = #current
-* category[uscore] = $LOINC#11506-3 "Progress Note"
+* category[adi].coding[0] = $LOINC#42348-3 "Advance Healthcare Directives"
+* category[adi].text = "Advance Healthcare Directives"
 * type = $LOINC#100532-1 "Social worker Outpatient Progress Note"
 * type.text = "Social worker Progress Note"
 * subject = Reference(Patient/Example-Smith-Johnson-Patient1)

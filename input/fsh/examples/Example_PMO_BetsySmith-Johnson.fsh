@@ -51,10 +51,8 @@ Usage: #example
 
 * language = #en-US
 
-* extension[composition-clinicaldocument-versionNumber].valueString = "2024-03-29T14:25:34-05:00"  // versionNumber changed to dateTime stamp (fix for FHIR-46150)
 * extension[adi-dataEnterer-extension].valueReference = Reference(Example-Smith-Johnson-Patient1)
 * extension[adi-healthcareAgentParticipant-extension].valueReference = Reference(PractitionerRole/Example-Kyle-Anydoc-PractitionerRole1)
-* extension[adi-expiration-date-extension].valueDateTime = "2024-03-29T14:25:34-05:00"
 * extension[adi-performer-extension].valueReference = Reference(PractitionerRole/Example-Kyle-Anydoc-PractitionerRole1)
 * extension[adi-informant-extension].valueReference = Reference(RelatedPerson/Example-Smith-Johnson-HealthcareAgent1)
 * extension[adi-document-revoke-status].valueCode = ADIRevokeStatusCS#deprecated
@@ -67,7 +65,6 @@ Usage: #example
 * status = #final
 * type = $LOINC#93037-0 "Portable medical order form"
 * category[clinicalnotecategory] = $LOINC#107903-7 "Clinical note"
-* category[advanceDirectiveCategory] = $LOINC#42348-3 "Advance healthcare directives"
 * subject = Reference(Example-Smith-Johnson-Patient1)
 * date = "2023-03-29T14:25:34-05:00"
 * author = Reference(PractitionerRole/Example-Kyle-Anydoc-PractitionerRole1)

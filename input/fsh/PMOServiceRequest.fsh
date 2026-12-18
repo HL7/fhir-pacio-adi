@@ -9,10 +9,6 @@ Description: "This profile is used to represent both a patient authored care pla
 * status = #active
 * intent = #directive
 
-// TODO need a category 
-// TODO may need to get a variance request from us core ServiceRequest. In different version and also do any of the categories fit?
-// http://hl7.org/fhir/us/core/STU5.0.1/ValueSet-us-core-servicerequest-category.html
-
 * category 1..* MS
 * code 1..1 MS
 
@@ -26,7 +22,9 @@ Description: "This profile is used to represent both a patient authored care pla
 
 * asNeeded[x] 0..1 MS
 * asNeeded[x] only CodeableConcept
+* asNeeded[x] from $USCoreConditionCode (preferred)
 * asNeeded[x] ^definition = "A coded concept identifying the pre-condition that should be present for the patient for whom the treatment intervention pertains prior to performing or not performing the referenced procedure. For example 'no heart beat and not breathing', etc."
+* asNeeded[x] ^binding.description = "A coded concept identifying the pre-condition that should be present for the patient for whom the treatment intervention pertains prior to performing or not performing the referenced procedure. For example 'no heart beat and not breathing', etc."
 * asNeeded[x] ^comment = "If a single coded concept is not available to express the precondition, represent the precondition as narrative in the asNeededCodableConcept.text element."
 
 Profile: ADIPMOCPRServiceRequest
