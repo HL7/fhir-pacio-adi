@@ -1130,8 +1130,8 @@ Usage: #example
 
 * type.coding[0] = $LOINC#86533-7 "Patient Living will"
 
-* category.coding[0] = http://hl7.org/fhir/us/core/CodeSystem/us-core-documentreference-category#clinical-note "Clinical Note"
-* category.text = "Clinical Note"
+* category[adi].coding[0] = $LOINC#42348-3 "Advance Healthcare Directives"
+* category[adi].text = "Advance Healthcare Directives"
 
 * subject = Reference(Example-Smith-Johnson-Patient1)
 
